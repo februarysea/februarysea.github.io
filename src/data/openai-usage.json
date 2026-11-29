@@ -1,9 +1,9 @@
 {
   "version": 1,
   "source": "openai-organization-completions",
-  "generatedAt": "2026-11-28T22:19:27.424447+00:00",
+  "generatedAt": "2026-11-29T22:24:30.117628+00:00",
   "startDate": "2026-11-03",
-  "throughDate": "2026-11-28",
+  "throughDate": "2026-11-29",
   "daily": [
     {
       "date": "2026-11-03",
@@ -212,6 +212,25 @@
           "cachedInputTokens": 20310800,
           "outputTokens": 16163,
           "requests": 104
+        }
+      ]
+    },
+    {
+      "date": "2026-11-29",
+      "models": [
+        {
+          "model": "gpt-6-luna",
+          "inputTokens": 34296,
+          "cachedInputTokens": 14525,
+          "outputTokens": 1234,
+          "requests": 26
+        },
+        {
+          "model": "gpt-6.2-sol",
+          "inputTokens": 59717544,
+          "cachedInputTokens": 57034746,
+          "outputTokens": 39145,
+          "requests": 204
         }
       ]
     }
