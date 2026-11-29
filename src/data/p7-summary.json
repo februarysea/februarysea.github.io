@@ -1,16 +1,16 @@
 {
   "schemaVersion": 1,
   "source": "P7",
-  "updatedAt": "2026-11-28T22:19:30.049000+00:00",
+  "updatedAt": "2026-11-29T22:24:37.088000+00:00",
   "window": {
-    "from": "2026-11-23",
-    "to": "2026-11-29"
+    "from": "2026-11-24",
+    "to": "2026-11-30"
   },
   "quality": {
-    "total": 35,
-    "kept": 27,
-    "excluded": 8,
-    "outsideRange": 6,
+    "total": 36,
+    "kept": 26,
+    "excluded": 10,
+    "outsideRange": 8,
     "madOutliers": 2
   },
   "cats": {
@@ -221,14 +221,19 @@
           "date": "2026-11-28",
           "kg": 6.717,
           "samples": 3
+        },
+        {
+          "date": "2026-11-29",
+          "kg": 6.705,
+          "samples": 1
         }
       ],
       "latestMeasurement": {
-        "date": "2026-11-28",
-        "kg": 6.735
+        "date": "2026-11-29",
+        "kg": 6.705
       },
-      "visits7d": 11,
-      "medianDurationSeconds7d": 137
+      "visits7d": 10,
+      "medianDurationSeconds7d": 153.5
     },
     "doubao": {
       "assignment": "weight-estimate",
@@ -440,13 +445,18 @@
         },
         {
           "date": "2026-11-29",
-          "kg": 4.858,
-          "samples": 1
+          "kg": 4.8155,
+          "samples": 2
+        },
+        {
+          "date": "2026-11-30",
+          "kg": 4.803,
+          "samples": 2
         }
       ],
       "latestMeasurement": {
-        "date": "2026-11-29",
-        "kg": 4.858
+        "date": "2026-11-30",
+        "kg": 4.957
       },
       "visits7d": 16,
       "medianDurationSeconds7d": 38.0
