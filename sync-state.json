@@ -3,13 +3,13 @@
   "accountHash": "fad74173ebd3d59ffc4adf92ea841e9f4fb132632425674831d47af231d525a5",
   "catalogHash": "4fda20c4ca4eee2b7a0189b672bc207d5db0fe9cda7bf34c030b1561e8fed25d",
   "fromMs": 1788607588072,
-  "checkedThroughMs": 1795904368861,
+  "checkedThroughMs": 1795991073028,
   "sessions": {
     "3d463ef4c9b8f929dc6e3a4de90ecca4b18647ed4a7b251774bcf34596eea6f7": {
       "date": "2026-09-15",
       "position": 0,
-      "summaryHash": "780e9ad20f595df9f786e848f152e0642a56bddfef7bd3e61f62425c8b0b68ba",
-      "verifiedAtMs": 1795565820663,
+      "summaryHash": "d321f1a682ce15c8965f924a8c36e4dc96013f3d3ba2f0cef44d0b507f93db9d",
+      "verifiedAtMs": 1795991073028,
       "missingSinceMs": null,
       "sets": [
         {
@@ -431,8 +431,8 @@
     "a30669b5d873e348450a94da36294cdf44481e1c0fe296ef3de247372c9836c3": {
       "date": "2026-09-17",
       "position": 3,
-      "summaryHash": "d4fc46500c29eb9b040138e653f56a6f040ebd9b2bbee82744f2b038b2fc3d89",
-      "verifiedAtMs": 1795565820663,
+      "summaryHash": "cfbcc907b6e5c8af5aaf756d0336f04cdba20b06b288ae746f8c716eda5d3039",
+      "verifiedAtMs": 1795991073028,
       "missingSinceMs": null,
       "sets": [
         {
@@ -563,8 +563,8 @@
     "0988d4bcc7b6ab63435192aa310b9fe54305e0b65b42703b65c4a1bd4a4c77ef": {
       "date": "2026-09-18",
       "position": 4,
-      "summaryHash": "5893df2984e3d946c47d8b452a3226d2dc831aea6fc22ac64cc09c1dea7d82b9",
-      "verifiedAtMs": 1795565820663,
+      "summaryHash": "d14e07161db8f7f355f20dd4948c8ca47f592f4a581836733cf1d5992dd0c33e",
+      "verifiedAtMs": 1795991073028,
       "missingSinceMs": null,
       "sets": [
         {
@@ -917,8 +917,8 @@
     "27ae3e6aa6d77ebcc416cc9ebe9c9e4c6eb73bb46da9bf66764569ceff5a8ac2": {
       "date": "2026-09-23",
       "position": 7,
-      "summaryHash": "95206f1de95ec48dc206996b09b7c91edd0b1dbf2d8b75d2fe537eb184060d95",
-      "verifiedAtMs": 1795565820663,
+      "summaryHash": "8793fe4b87b4c47f40449a71769f84b506c60995bcf6d31ad4a13122aa1edf2d",
+      "verifiedAtMs": 1795991073028,
       "missingSinceMs": null,
       "sets": [
         {
@@ -1118,8 +1118,8 @@
     "8ec09d8e975416ec982cad07ce2a238ca189cd990821dfb323cdb1c553bf9e1b": {
       "date": "2026-09-23",
       "position": 8,
-      "summaryHash": "bbace78d7d1fb4aa59f553ef5304f8cf389ab8f8227d0a8725c40ba26a8c7660",
-      "verifiedAtMs": 1795565820663,
+      "summaryHash": "c8d08a3b31be464743ccc415c73446e460b1aa3237f0c75399ce5ce69b24bb6f",
+      "verifiedAtMs": 1795991073028,
       "missingSinceMs": null,
       "sets": [
         {
@@ -1403,8 +1403,8 @@
     "512fd8ab7a1bb65b185d8d43d99633418d6cc594d075cfd172d1fd6cd4c6ab56": {
       "date": "2026-09-28",
       "position": 10,
-      "summaryHash": "c1e9fb6243c2122e5bf4cac5b8833d9689f7d1890ab8ffd960558d8844241967",
-      "verifiedAtMs": 1795565820663,
+      "summaryHash": "ad1b08efb2ea2beb2b59462a97dec03445d3f7f86fa68811a93314bd8ef2b1d5",
+      "verifiedAtMs": 1795991073028,
       "missingSinceMs": null,
       "sets": [
         {
@@ -1640,8 +1640,8 @@
     "5be0592fcf18b9e3dc12dc4241f913205b5f3f34e47e907628a46fb4b339039a": {
       "date": "2026-10-20",
       "position": 12,
-      "summaryHash": "6dcca3b4a2968bce7744c6498f4a20bef4330222f4fa397996f861f62a0aeb0c",
-      "verifiedAtMs": 1795565820663,
+      "summaryHash": "ab305434fc9671e87fe7bbef95d736eed93e4a1a3577bba57bab7dd4066476ff",
+      "verifiedAtMs": 1795991073028,
       "missingSinceMs": null,
       "sets": [
         {
@@ -1844,8 +1844,8 @@
     "6bdd73f1ff6d55dde1870dbdbfb4e05fd671e5680ef22dbbb6e06a51a1327b81": {
       "date": "2026-10-20",
       "position": 13,
-      "summaryHash": "cfa9d75aae8780bfddeda01b121f0d528ab1e8b192cb13493e026c878eb406c2",
-      "verifiedAtMs": 1795565820663,
+      "summaryHash": "125c2581762d9f89cd63d35a08447ca6c28ba795752aeb65540cba44274a6053",
+      "verifiedAtMs": 1795991073028,
       "missingSinceMs": null,
       "sets": [
         {
@@ -2318,8 +2318,8 @@
     "3f52cf94d8a38eb6b6d11b4e4eed56bdfb2cf8d05826d89fae0b1663add8f7cd": {
       "date": "2026-10-22",
       "position": 16,
-      "summaryHash": "1cee4af1a45761c59532210baa1fed787c1b38cd401775e53df2ea5417a1692a",
-      "verifiedAtMs": 1795565820663,
+      "summaryHash": "d768b6e590d2e409a6e6cd674a7b74d23d9876f7c5a448c05ed086b93c553265",
+      "verifiedAtMs": 1795991073028,
       "missingSinceMs": null,
       "sets": [
         {
@@ -2942,8 +2942,8 @@
     "9a2808a5c81f1f45980378084d234250268504a284068c0cb15fb7fb7e6658c4": {
       "date": "2026-10-25",
       "position": 20,
-      "summaryHash": "bd8df2b8ffe0264bb52784a8a99476f3518354047e87b471a358b7f29e9f5e88",
-      "verifiedAtMs": 1795565820663,
+      "summaryHash": "30bc8802b9057047cddc593cd6c9ce6063a2be4e7a60c95b248d76691bef3a2b",
+      "verifiedAtMs": 1795991073028,
       "missingSinceMs": null,
       "sets": [
         {
@@ -3086,8 +3086,8 @@
     "66a8e754ae29c4b980d9f03f0af81d88a24d03bbee3eabb7da2e128b817e6766": {
       "date": "2026-10-25",
       "position": 21,
-      "summaryHash": "e575fad8780b3d2321d374af984195d9cc279b69684935b45fef7a56aab47c29",
-      "verifiedAtMs": 1795565820663,
+      "summaryHash": "41c48d36acaf18f24d32ba1267580e7070e544727e05fabdba3e98afd94ef28d",
+      "verifiedAtMs": 1795991073028,
       "missingSinceMs": null,
       "sets": [
         {
@@ -3206,8 +3206,8 @@
     "3a5af0ebc2ed0b860ee818da4c7db0ec6f8d8ea1a95bd7f284f30b9adc856689": {
       "date": "2026-10-25",
       "position": 22,
-      "summaryHash": "a2e347877afe3fcf2e2a1178e8ab2ab21f7c67cadbdc3716e4488e7f971b9d48",
-      "verifiedAtMs": 1795650972388,
+      "summaryHash": "059e6d54238ebb34e824e5432fbece3e4d314d372a61a94cb370a128a36a6aa9",
+      "verifiedAtMs": 1795991073028,
       "missingSinceMs": null,
       "sets": [
         {
@@ -3545,8 +3545,8 @@
     "ced61354d43a4f59960eea80d9b492f143fd82af7ab3644c064572ebe37add78": {
       "date": "2026-10-26",
       "position": 24,
-      "summaryHash": "9713c8086b935edcbb933eeaea469fd025b48c19db561969934d35e4132e629a",
-      "verifiedAtMs": 1795565820663,
+      "summaryHash": "ad94a7c48be6b948c58a1743409b64134a09f002534055bde4c6f1d5452eef21",
+      "verifiedAtMs": 1795991073028,
       "missingSinceMs": null,
       "sets": [
         {
@@ -4240,8 +4240,8 @@
     "2da55dedc8509534aa5569f597b7d7c15f3dc3517a5906c3dd018d7bf78df491": {
       "date": "2026-10-28",
       "position": 28,
-      "summaryHash": "7f9f0a2e08b00ba7f35289c0f56c7d367c833593789a7b992888433464275c2f",
-      "verifiedAtMs": 1795565820663,
+      "summaryHash": "fe008b5e2c38bd5c38bbd8063ed2b3a32dddc754014be321486930f663917cbd",
+      "verifiedAtMs": 1795991073028,
       "missingSinceMs": null,
       "sets": [
         {
@@ -4405,8 +4405,8 @@
     "4bf35701def3d9dfa42643c368ef44e51a5125c06266e426a04be13322d5fbb6": {
       "date": "2026-10-28",
       "position": 29,
-      "summaryHash": "7642fee3f3303a2a766a2014f4ca2f7f0523714f2f817f9877462d6829cecd5c",
-      "verifiedAtMs": 1795565820663,
+      "summaryHash": "208964a0abac6a2b3c190e8df2ad329b2ba907743083173a15241650eeea2569",
+      "verifiedAtMs": 1795991073028,
       "missingSinceMs": null,
       "sets": [
         {
@@ -4525,8 +4525,8 @@
     "411df6ced6375970213ab104ea289f86c3aefb28c3c4b4d8d8e8015642bbb427": {
       "date": "2026-10-28",
       "position": 30,
-      "summaryHash": "b7ae0994d965bf5909aee8b5097ce5aa8ad7a2468ac5bfafda8acaa542c93a7b",
-      "verifiedAtMs": 1795650972388,
+      "summaryHash": "3aa001672efe1468f64d5cc53804b91c43e7be791876d8c15af4febb44ac9b74",
+      "verifiedAtMs": 1795991073028,
       "missingSinceMs": null,
       "sets": [
         {
@@ -4858,8 +4858,8 @@
     "b474a4376ad018ca82ae92175b2c8512b11db3d3815b9ffe499f737e4222289a": {
       "date": "2026-11-03",
       "position": 32,
-      "summaryHash": "b2c648b49fd1dfb025b98b1a4ca54ecf8401835c57a56e8319050bdf8f59496b",
-      "verifiedAtMs": 1795565820663,
+      "summaryHash": "a43948866f04bce95c08550a4e524649681497e206a934f49277834abc04e505",
+      "verifiedAtMs": 1795991073028,
       "missingSinceMs": null,
       "sets": [
         {
@@ -5494,8 +5494,8 @@
     "6f46026ccf067e68bda087bbd3bf3b5ca493548dae7a160587777d7e4e280909": {
       "date": "2026-11-05",
       "position": 36,
-      "summaryHash": "e6d867ebfa1f4650e5a7050097c2615df7b9294659d7b6c5f276975a54147ac0",
-      "verifiedAtMs": 1795565820663,
+      "summaryHash": "29a896cf3b7302dea7a2991862fcaf57f938c5cfa847c262ce7870a7f7c66d40",
+      "verifiedAtMs": 1795991073028,
       "missingSinceMs": null,
       "sets": [
         {
@@ -5662,8 +5662,8 @@
     "9fc2f47f12895b17783a83a5dae5f239000cc9a3b5b5546dfa725e4375595197": {
       "date": "2026-11-05",
       "position": 37,
-      "summaryHash": "9c4e3138003c88b148b058e00e35094cdd7e697555ca0db2735d0e606dceb3f1",
-      "verifiedAtMs": 1795565820663,
+      "summaryHash": "7619a816d184a9be161da58504dd6039073168de8397242b7332761a2dc7490e",
+      "verifiedAtMs": 1795991073028,
       "missingSinceMs": null,
       "sets": [
         {
@@ -5782,8 +5782,8 @@
     "a8fa8b3d7e009eccc9a188c58b79158c9f88b0b69ce7df1ec5ef19e265e15fa8": {
       "date": "2026-11-05",
       "position": 38,
-      "summaryHash": "5e07bbaf11a00eb523d5466dd028aa59274b2381e4e12c4b97dc1b6006983980",
-      "verifiedAtMs": 1795650972388,
+      "summaryHash": "2887268ea87fbde5069aa2a8d9fae65005c7453746d276af135045d2de46dd75",
+      "verifiedAtMs": 1795991073028,
       "missingSinceMs": null,
       "sets": [
         {
@@ -6136,8 +6136,8 @@
     "cc272b9ccb320eaf5a475a8e2ebdec66fdfa4634120500534363314fb095e96f": {
       "date": "2026-11-07",
       "position": 40,
-      "summaryHash": "fc6b51e5053fe9c456cf704d85ec42813f0284ec7f9db419b3585efc46fbc4de",
-      "verifiedAtMs": 1795565820663,
+      "summaryHash": "af3e34a08d84cc3e41bf46d4f00a9c357fd98cc546e0c35908dae1d135a01627",
+      "verifiedAtMs": 1795991073028,
       "missingSinceMs": null,
       "sets": [
         {
@@ -6475,8 +6475,8 @@
     "6121ac4ee14941ab25cb95437485b2db5975c910f303070945ddedf0ec86541a": {
       "date": "2026-11-09",
       "position": 42,
-      "summaryHash": "1491c6b1759b05dc159da50df647f621885264912c5d7005478bbf72f7e89524",
-      "verifiedAtMs": 1795565820663,
+      "summaryHash": "1a77de6f9825c8934f1bc73afb91a56766695f90115ecfa44d541250020efcbd",
+      "verifiedAtMs": 1795991073028,
       "missingSinceMs": null,
       "sets": [
         {
@@ -6643,8 +6643,8 @@
     "f93464d684af017669375121ceef45a2323fac5484f8b2af375faa8272da2f40": {
       "date": "2026-11-09",
       "position": 43,
-      "summaryHash": "c28a719ebbbd3ea023ac601902fb858f6c584af9d270ba180c49fe19255a6155",
-      "verifiedAtMs": 1795565820663,
+      "summaryHash": "c6054f3a41dc5635cedb03e955f67a72092a5b5ef3926fdd3528f013d17ad2f6",
+      "verifiedAtMs": 1795991073028,
       "missingSinceMs": null,
       "sets": [
         {
@@ -7165,8 +7165,8 @@
     "74de11c17a35688e512df997c584fc3214953f513dad29326d637e72b755c722": {
       "date": "2026-11-11",
       "position": 46,
-      "summaryHash": "e20d2adc9bec866eb3b8d55ebfc88ad19a69ed94ffbbb34136505f123a11882b",
-      "verifiedAtMs": 1795565820663,
+      "summaryHash": "c84875562ce41495be62c1fedb14cb4fd28a99050fce5efebbc7ec7bc7a4f303",
+      "verifiedAtMs": 1795991073028,
       "missingSinceMs": null,
       "sets": [
         {
@@ -7504,8 +7504,8 @@
     "94ed97e1289598ce3e8ebfd563c39af35cb59b2b2f5debfbaf7db1bca76418ac": {
       "date": "2026-11-11",
       "position": 48,
-      "summaryHash": "02583043f6092c8f3608ba82b9354826402fed509e964921cdbd8a23623d9306",
-      "verifiedAtMs": 1795650972388,
+      "summaryHash": "fe33e4d535c908f37a0130ff3b19a26195ab9b09fa3792929c9829c28721b380",
+      "verifiedAtMs": 1795991073028,
       "missingSinceMs": null,
       "sets": [
         {
@@ -7882,8 +7882,8 @@
     "dddd33749534a659f92510ecc5ca2c7dbb96bfde0cf2951725eee403cb272c83": {
       "date": "2026-11-16",
       "position": 50,
-      "summaryHash": "1c16f5af851542a6eaaf8a4806bc5d7e3d7e2f05189c7945a8de562031eca5a9",
-      "verifiedAtMs": 1795565820663,
+      "summaryHash": "5730a2b8bea6f2a5b4a730caadb03d7e0b293787dc0f6b7043cebaa42d5dc6ce",
+      "verifiedAtMs": 1795991073028,
       "missingSinceMs": null,
       "sets": [
         {
@@ -8050,8 +8050,8 @@
     "63f524d3fd40100f397246c9a788fdca51b4d0a9bae43e3c4e53695711da1183": {
       "date": "2026-11-16",
       "position": 51,
-      "summaryHash": "f62927bfe8a0e5778640dbf51ba5e77946c438c793d655707a4ef9393e35a18c",
-      "verifiedAtMs": 1795565820663,
+      "summaryHash": "ab596ade39e3cc349afa8d5a146a828157795e619e27f7ac16397161ae5d820c",
+      "verifiedAtMs": 1795991073028,
       "missingSinceMs": null,
       "sets": [
         {
@@ -8287,8 +8287,8 @@
     "94f77790e761e480d4cea36cd8287561f1394a6f1cd94fc5803b5e56f6c97acf": {
       "date": "2026-11-18",
       "position": 53,
-      "summaryHash": "ed11d0afb088e1fce7e11143e986a873213434770834ea938e3ccad1d7aeebe7",
-      "verifiedAtMs": 1795565820663,
+      "summaryHash": "d4b4c135f741d492d9dbe4e21af5d968e0bfb387821eb23a181d4fafb42dd220",
+      "verifiedAtMs": 1795991073028,
       "missingSinceMs": null,
       "sets": [
         {
@@ -8623,8 +8623,8 @@
     "b8a985b868ab4412613ab936707f90927aa194e2bf775743aa610d8f0839c7fb": {
       "date": "2026-11-18",
       "position": 55,
-      "summaryHash": "70f9b4b0ff9548aacea2fe1d90e606736ed024ed68222d720351cfe838d84e6f",
-      "verifiedAtMs": 1795823514487,
+      "summaryHash": "3b0208dc7a1b92387180f48bc59b39b9281d84151250a6838ad7f62ad76b08db",
+      "verifiedAtMs": 1795991073028,
       "missingSinceMs": null,
       "sets": [
         {
@@ -8701,8 +8701,8 @@
     "5cb1294a0386bff97b8509c4965e237e3d62481a6d5a15acfad656a223255207": {
       "date": "2026-11-24",
       "position": 56,
-      "summaryHash": "d92473b3cf072c82d5bd5c03892b01b9c0b70bb546f9d3d0550775d464cde5cc",
-      "verifiedAtMs": 1795738374136,
+      "summaryHash": "a11c01a1865dffe526bb06bedec688244aa7da88733e2bb48bc28142a447c2da",
+      "verifiedAtMs": 1795991073028,
       "missingSinceMs": null,
       "sets": [
         {
@@ -8869,8 +8869,8 @@
     "9075bfc99f513cde7106f6603f85a89728ce115b37e0d3d9272559d4e55759b7": {
       "date": "2026-11-24",
       "position": 57,
-      "summaryHash": "a632f2a57ac67098db8af5c02d22f666bdfe7af646797a012ac39738e4ee87b9",
-      "verifiedAtMs": 1795738374136,
+      "summaryHash": "e5a79ca586949b9bb6572fc167513e6f5c317536f0f6899973c1dbf6ebce33b1",
+      "verifiedAtMs": 1795991073028,
       "missingSinceMs": null,
       "sets": [
         {
@@ -8989,8 +8989,8 @@
     "ec696b9efab56df88303734a5e1bfcdd79702362abfc84a848970e51c50dfc75": {
       "date": "2026-11-24",
       "position": 58,
-      "summaryHash": "47f2f02856ce12339bf5f5432ff465e7d29d105a6fbd99214029b3e972b9718f",
-      "verifiedAtMs": 1795738374136,
+      "summaryHash": "580def0b0daf9b619da999b857593df534a83367c616811f9c947231d5d30ce8",
+      "verifiedAtMs": 1795991073028,
       "missingSinceMs": null,
       "sets": [
         {
@@ -9074,6 +9074,846 @@
             },
             {
               "meanVelocityMps": 0.543
+            }
+          ]
+        }
+      ]
+    },
+    "3648bca62b9349aab612cf07d31efce79e3c0001d23e10f09b39993f877acdbd": {
+      "date": "2026-11-27",
+      "position": 59,
+      "summaryHash": "65e9209de799cce601833c7099981880bc9a62828796280ffbfa35c05aaf003d",
+      "verifiedAtMs": 1795991073028,
+      "missingSinceMs": null,
+      "sets": [
+        {
+          "id": "set-07bb2b1c9409205f3029",
+          "exercise": "Squat",
+          "weightKg": 90,
+          "repCount": 5,
+          "work": false,
+          "reps": [
+            {
+              "meanVelocityMps": 0.48
+            },
+            {
+              "meanVelocityMps": 0.491
+            },
+            {
+              "meanVelocityMps": 0.511
+            },
+            {
+              "meanVelocityMps": 0.492
+            },
+            {
+              "meanVelocityMps": 0.451
+            }
+          ]
+        },
+        {
+          "id": "set-c904a4271a4385fee804",
+          "exercise": "Squat",
+          "weightKg": 20,
+          "repCount": 10,
+          "work": false,
+          "reps": [
+            {
+              "meanVelocityMps": 0.63
+            },
+            {
+              "meanVelocityMps": 0.678
+            },
+            {
+              "meanVelocityMps": 0.625
+            },
+            {
+              "meanVelocityMps": 0.67
+            },
+            {
+              "meanVelocityMps": 0.66
+            },
+            {
+              "meanVelocityMps": 0.661
+            },
+            {
+              "meanVelocityMps": 0.661
+            },
+            {
+              "meanVelocityMps": 0.692
+            },
+            {
+              "meanVelocityMps": 0.664
+            },
+            {
+              "meanVelocityMps": 0.708
+            }
+          ]
+        },
+        {
+          "id": "set-beab959d42148b019596",
+          "exercise": "Squat",
+          "weightKg": 60,
+          "repCount": 5,
+          "work": false,
+          "reps": [
+            {
+              "meanVelocityMps": 0.622
+            },
+            {
+              "meanVelocityMps": 0.623
+            },
+            {
+              "meanVelocityMps": 0.623
+            },
+            {
+              "meanVelocityMps": 0.578
+            },
+            {
+              "meanVelocityMps": 0.588
+            }
+          ]
+        },
+        {
+          "id": "set-d25eedbdea80aeeeedd8",
+          "exercise": "Squat",
+          "weightKg": 120,
+          "repCount": 5,
+          "work": true,
+          "reps": [
+            {
+              "meanVelocityMps": 0.518
+            },
+            {
+              "meanVelocityMps": 0.487
+            },
+            {
+              "meanVelocityMps": 0.441
+            },
+            {
+              "meanVelocityMps": 0.406
+            },
+            {
+              "meanVelocityMps": 0.47
+            }
+          ]
+        },
+        {
+          "id": "set-47773281ee430d163f42",
+          "exercise": "Squat",
+          "weightKg": 120,
+          "repCount": 5,
+          "work": true,
+          "reps": [
+            {
+              "meanVelocityMps": 0.528
+            },
+            {
+              "meanVelocityMps": 0.512
+            },
+            {
+              "meanVelocityMps": 0.487
+            },
+            {
+              "meanVelocityMps": 0.489
+            },
+            {
+              "meanVelocityMps": 0.491
+            }
+          ]
+        },
+        {
+          "id": "set-99dc636edfb92198425e",
+          "exercise": "Squat",
+          "weightKg": 120,
+          "repCount": 5,
+          "work": true,
+          "reps": [
+            {
+              "meanVelocityMps": 0.484
+            },
+            {
+              "meanVelocityMps": 0.457
+            },
+            {
+              "meanVelocityMps": 0.485
+            },
+            {
+              "meanVelocityMps": 0.431
+            },
+            {
+              "meanVelocityMps": 0.417
+            }
+          ]
+        }
+      ]
+    },
+    "94b27ae36f3be4325d2703cb5d59656ed5f378c790df987576021dab61b2a112": {
+      "date": "2026-11-27",
+      "position": 60,
+      "summaryHash": "04637dfe9353f1a4b82c2449da51453eb886a635c067a8994a3c8453edc3b0da",
+      "verifiedAtMs": 1795991073028,
+      "missingSinceMs": null,
+      "sets": [
+        {
+          "id": "set-d3a35dca5e2c724c875b",
+          "exercise": "Bench Press",
+          "weightKg": 50,
+          "repCount": 5,
+          "work": false,
+          "reps": [
+            {
+              "meanVelocityMps": 0.454
+            },
+            {
+              "meanVelocityMps": 0.489
+            },
+            {
+              "meanVelocityMps": 0.5
+            },
+            {
+              "meanVelocityMps": 0.468
+            },
+            {
+              "meanVelocityMps": 0.475
+            }
+          ]
+        },
+        {
+          "id": "set-cd8e261369147b99e4f5",
+          "exercise": "Bench Press",
+          "weightKg": 20,
+          "repCount": 11,
+          "work": false,
+          "reps": [
+            {
+              "meanVelocityMps": 0.608
+            },
+            {
+              "meanVelocityMps": 0.636
+            },
+            {
+              "meanVelocityMps": 0.67
+            },
+            {
+              "meanVelocityMps": 0.724
+            },
+            {
+              "meanVelocityMps": 0.753
+            },
+            {
+              "meanVelocityMps": 0.72
+            },
+            {
+              "meanVelocityMps": 0.714
+            },
+            {
+              "meanVelocityMps": 0.66
+            },
+            {
+              "meanVelocityMps": 0.645
+            },
+            {
+              "meanVelocityMps": 0.568
+            },
+            {
+              "meanVelocityMps": 1.344
+            }
+          ]
+        },
+        {
+          "id": "set-86245cdf23c1f2f69087",
+          "exercise": "Bench Press",
+          "weightKg": 70,
+          "repCount": 5,
+          "work": false,
+          "reps": [
+            {
+              "meanVelocityMps": 0.456
+            },
+            {
+              "meanVelocityMps": 0.411
+            },
+            {
+              "meanVelocityMps": 0.423
+            },
+            {
+              "meanVelocityMps": 0.397
+            },
+            {
+              "meanVelocityMps": 0.404
+            }
+          ]
+        },
+        {
+          "id": "set-91a3f4b3cfbc63e6d7d5",
+          "exercise": "Bench Press",
+          "weightKg": 90,
+          "repCount": 5,
+          "work": true,
+          "reps": [
+            {
+              "meanVelocityMps": 0.299
+            },
+            {
+              "meanVelocityMps": 0.329
+            },
+            {
+              "meanVelocityMps": 0.301
+            },
+            {
+              "meanVelocityMps": 0.267
+            },
+            {
+              "meanVelocityMps": 0.202
+            }
+          ]
+        },
+        {
+          "id": "set-b7c1b3a6322e7e7ca2dd",
+          "exercise": "Bench Press",
+          "weightKg": 90,
+          "repCount": 5,
+          "work": true,
+          "reps": [
+            {
+              "meanVelocityMps": 0.333
+            },
+            {
+              "meanVelocityMps": 0.304
+            },
+            {
+              "meanVelocityMps": 0.308
+            },
+            {
+              "meanVelocityMps": 0.304
+            },
+            {
+              "meanVelocityMps": 0.243
+            }
+          ]
+        },
+        {
+          "id": "set-9412d1fdd145cfe98799",
+          "exercise": "Bench Press",
+          "weightKg": 90,
+          "repCount": 6,
+          "work": true,
+          "reps": [
+            {
+              "meanVelocityMps": 0.303
+            },
+            {
+              "meanVelocityMps": 0.33
+            },
+            {
+              "meanVelocityMps": 0.293
+            },
+            {
+              "meanVelocityMps": 0.264
+            },
+            {
+              "meanVelocityMps": 0.209
+            },
+            {
+              "meanVelocityMps": 0.177
+            }
+          ]
+        }
+      ]
+    },
+    "52391890f59fe3e79f77eecfa5098987b7a32c968683f83b2edfb898488c73b9": {
+      "date": "2026-11-27",
+      "position": 61,
+      "summaryHash": "d2bce8ea4dd58f3b7994c4b54fb1a38f5cea14fe9b2e74f76e54b2b482ddfc01",
+      "verifiedAtMs": 1795991073028,
+      "missingSinceMs": null,
+      "sets": [
+        {
+          "id": "set-074759ebc07d6633c232",
+          "exercise": "Sumo Deadlift",
+          "weightKg": 60,
+          "repCount": 5,
+          "work": false,
+          "reps": [
+            {
+              "meanVelocityMps": 0.574
+            },
+            {
+              "meanVelocityMps": 0.605
+            },
+            {
+              "meanVelocityMps": 0.48
+            },
+            {
+              "meanVelocityMps": 0.512
+            },
+            {
+              "meanVelocityMps": 0.517
+            }
+          ]
+        },
+        {
+          "id": "set-c2e997193880da82293c",
+          "exercise": "Sumo Deadlift",
+          "weightKg": 90,
+          "repCount": 5,
+          "work": false,
+          "reps": [
+            {
+              "meanVelocityMps": 0.42
+            },
+            {
+              "meanVelocityMps": 0.488
+            },
+            {
+              "meanVelocityMps": 0.467
+            },
+            {
+              "meanVelocityMps": 0.479
+            },
+            {
+              "meanVelocityMps": 0.507
+            }
+          ]
+        },
+        {
+          "id": "set-6b4af5064953b2bb20d6",
+          "exercise": "Sumo Deadlift",
+          "weightKg": 120,
+          "repCount": 1,
+          "work": true,
+          "reps": [
+            {
+              "meanVelocityMps": 0.383
+            }
+          ]
+        },
+        {
+          "id": "set-ea7372ffd266c807a499",
+          "exercise": "Sumo Deadlift",
+          "weightKg": 120,
+          "repCount": 4,
+          "work": true,
+          "reps": [
+            {
+              "meanVelocityMps": 0.424
+            },
+            {
+              "meanVelocityMps": 0.451
+            },
+            {
+              "meanVelocityMps": 0.453
+            },
+            {
+              "meanVelocityMps": 0.411
+            }
+          ]
+        }
+      ]
+    },
+    "4360ad0f7941e2b647e949400a745648c7c3ce9783739d7c4b4ab1afc1b5ad34": {
+      "date": "2026-11-29",
+      "position": 62,
+      "summaryHash": "e6e6de8b26cdc4055e176a7b7b96fe4c4d6161ac3b43d1f201c634f82a579c16",
+      "verifiedAtMs": 1795991073028,
+      "missingSinceMs": null,
+      "sets": [
+        {
+          "id": "set-4050ac4f1d8da2babc2a",
+          "exercise": "Squat",
+          "weightKg": 100,
+          "repCount": 5,
+          "work": false,
+          "reps": [
+            {
+              "meanVelocityMps": 0.606
+            },
+            {
+              "meanVelocityMps": 0.583
+            },
+            {
+              "meanVelocityMps": 0.597
+            },
+            {
+              "meanVelocityMps": 0.564
+            },
+            {
+              "meanVelocityMps": 0.501
+            }
+          ]
+        },
+        {
+          "id": "set-72a54b878728981fbc5c",
+          "exercise": "Squat",
+          "weightKg": 60,
+          "repCount": 5,
+          "work": false,
+          "reps": [
+            {
+              "meanVelocityMps": 0.699
+            },
+            {
+              "meanVelocityMps": 0.734
+            },
+            {
+              "meanVelocityMps": 0.742
+            },
+            {
+              "meanVelocityMps": 0.609
+            },
+            {
+              "meanVelocityMps": 0.66
+            }
+          ]
+        },
+        {
+          "id": "set-fb3d8328cec997e989c3",
+          "exercise": "Squat",
+          "weightKg": 20,
+          "repCount": 10,
+          "work": false,
+          "reps": [
+            {
+              "meanVelocityMps": 0.675
+            },
+            {
+              "meanVelocityMps": 0.756
+            },
+            {
+              "meanVelocityMps": 0.787
+            },
+            {
+              "meanVelocityMps": 0.795
+            },
+            {
+              "meanVelocityMps": 0.823
+            },
+            {
+              "meanVelocityMps": 0.861
+            },
+            {
+              "meanVelocityMps": 0.877
+            },
+            {
+              "meanVelocityMps": 0.851
+            },
+            {
+              "meanVelocityMps": 0.856
+            },
+            {
+              "meanVelocityMps": 0.848
+            }
+          ]
+        },
+        {
+          "id": "set-64652bd6aacab8adb319",
+          "exercise": "Squat",
+          "weightKg": 122.5,
+          "repCount": 5,
+          "work": true,
+          "reps": [
+            {
+              "meanVelocityMps": 0.524
+            },
+            {
+              "meanVelocityMps": 0.495
+            },
+            {
+              "meanVelocityMps": 0.504
+            },
+            {
+              "meanVelocityMps": 0.496
+            },
+            {
+              "meanVelocityMps": 0.51
+            }
+          ]
+        },
+        {
+          "id": "set-a7a5246078b8ecbdb373",
+          "exercise": "Squat",
+          "weightKg": 122.5,
+          "repCount": 5,
+          "work": true,
+          "reps": [
+            {
+              "meanVelocityMps": 0.449
+            },
+            {
+              "meanVelocityMps": 0.465
+            },
+            {
+              "meanVelocityMps": 0.491
+            },
+            {
+              "meanVelocityMps": 0.498
+            },
+            {
+              "meanVelocityMps": 0.447
+            }
+          ]
+        },
+        {
+          "id": "set-3b53e538b3132a4b8d54",
+          "exercise": "Squat",
+          "weightKg": 122.5,
+          "repCount": 5,
+          "work": true,
+          "reps": [
+            {
+              "meanVelocityMps": 0.546
+            },
+            {
+              "meanVelocityMps": 0.548
+            },
+            {
+              "meanVelocityMps": 0.51
+            },
+            {
+              "meanVelocityMps": 0.519
+            },
+            {
+              "meanVelocityMps": 0.479
+            }
+          ]
+        }
+      ]
+    },
+    "0067b36ccb8ca929d5ab035cb3e6c52d079947a38ada3df4e65c59587da571c0": {
+      "date": "2026-11-29",
+      "position": 63,
+      "summaryHash": "b943cd4f4e29c14fc79991fe7b561c14e4898bbc798dd6567709790c4df63b58",
+      "verifiedAtMs": 1795991073028,
+      "missingSinceMs": null,
+      "sets": [
+        {
+          "id": "set-a3ca3370e30be1026904",
+          "exercise": "Overhead Press",
+          "weightKg": 20,
+          "repCount": 8,
+          "work": false,
+          "reps": [
+            {
+              "meanVelocityMps": 0.742
+            },
+            {
+              "meanVelocityMps": 0.825
+            },
+            {
+              "meanVelocityMps": 0.818
+            },
+            {
+              "meanVelocityMps": 0.848
+            },
+            {
+              "meanVelocityMps": 0.795
+            },
+            {
+              "meanVelocityMps": 0.772
+            },
+            {
+              "meanVelocityMps": 0.769
+            },
+            {
+              "meanVelocityMps": 0.645
+            }
+          ]
+        },
+        {
+          "id": "set-6890d09eaa0de69d678e",
+          "exercise": "Overhead Press",
+          "weightKg": 40,
+          "repCount": 5,
+          "work": false,
+          "reps": [
+            {
+              "meanVelocityMps": 0.47
+            },
+            {
+              "meanVelocityMps": 0.531
+            },
+            {
+              "meanVelocityMps": 0.518
+            },
+            {
+              "meanVelocityMps": 0.398
+            },
+            {
+              "meanVelocityMps": 0.414
+            }
+          ]
+        },
+        {
+          "id": "set-ac8194dd9be5f0c8795b",
+          "exercise": "Overhead Press",
+          "weightKg": 47.5,
+          "repCount": 5,
+          "work": true,
+          "reps": [
+            {
+              "meanVelocityMps": 0.366
+            },
+            {
+              "meanVelocityMps": 0.467
+            },
+            {
+              "meanVelocityMps": 0.424
+            },
+            {
+              "meanVelocityMps": 0.354
+            },
+            {
+              "meanVelocityMps": 0.335
+            }
+          ]
+        },
+        {
+          "id": "set-90ac2dec6693878fbd8b",
+          "exercise": "Overhead Press",
+          "weightKg": 47.5,
+          "repCount": 6,
+          "work": true,
+          "reps": [
+            {
+              "meanVelocityMps": 0.369
+            },
+            {
+              "meanVelocityMps": 0.373
+            },
+            {
+              "meanVelocityMps": 0.391
+            },
+            {
+              "meanVelocityMps": 0.382
+            },
+            {
+              "meanVelocityMps": 0.323
+            },
+            {
+              "meanVelocityMps": 0.35
+            }
+          ]
+        },
+        {
+          "id": "set-8cafde360e3b63a57b31",
+          "exercise": "Overhead Press",
+          "weightKg": 47.5,
+          "repCount": 5,
+          "work": true,
+          "reps": [
+            {
+              "meanVelocityMps": 0.343
+            },
+            {
+              "meanVelocityMps": 0.415
+            },
+            {
+              "meanVelocityMps": 0.354
+            },
+            {
+              "meanVelocityMps": 0.353
+            },
+            {
+              "meanVelocityMps": 0.273
+            }
+          ]
+        }
+      ]
+    },
+    "c58f6ad5e38703d0203168f7ba61204b4dd67fae7e2dff56c331312e93683567": {
+      "date": "2026-11-29",
+      "position": 64,
+      "summaryHash": "27cd64fbf1f14dfe57cd8022119e06f3fbc811916f98fafd6229524284373837",
+      "verifiedAtMs": 1795991073028,
+      "missingSinceMs": null,
+      "sets": [
+        {
+          "id": "set-6b2e5fe70e5b9d0f8084",
+          "exercise": "Pull-Up",
+          "weightKg": 80,
+          "repCount": 9,
+          "work": true,
+          "reps": [
+            {
+              "meanVelocityMps": 0.599
+            },
+            {
+              "meanVelocityMps": 0.521
+            },
+            {
+              "meanVelocityMps": 0.69
+            },
+            {
+              "meanVelocityMps": 0.664
+            },
+            {
+              "meanVelocityMps": 0.636
+            },
+            {
+              "meanVelocityMps": 0.682
+            },
+            {
+              "meanVelocityMps": 0.647
+            },
+            {
+              "meanVelocityMps": 0.619
+            },
+            {
+              "meanVelocityMps": 0.541
+            }
+          ]
+        },
+        {
+          "id": "set-a6d405d2afc06b5316a0",
+          "exercise": "Pull-Up",
+          "weightKg": 80,
+          "repCount": 6,
+          "work": true,
+          "reps": [
+            {
+              "meanVelocityMps": 0.512
+            },
+            {
+              "meanVelocityMps": 0.606
+            },
+            {
+              "meanVelocityMps": 0.55
+            },
+            {
+              "meanVelocityMps": 0.579
+            },
+            {
+              "meanVelocityMps": 0.508
+            },
+            {
+              "meanVelocityMps": 0.452
+            }
+          ]
+        },
+        {
+          "id": "set-2f91acb3fe047a84c832",
+          "exercise": "Pull-Up",
+          "weightKg": 80,
+          "repCount": 6,
+          "work": true,
+          "reps": [
+            {
+              "meanVelocityMps": 0.564
+            },
+            {
+              "meanVelocityMps": 0.535
+            },
+            {
+              "meanVelocityMps": 0.646
+            },
+            {
+              "meanVelocityMps": 0.599
+            },
+            {
+              "meanVelocityMps": 0.535
+            },
+            {
+              "meanVelocityMps": 0.492
             }
           ]
         }
