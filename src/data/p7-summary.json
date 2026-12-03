@@ -1,17 +1,17 @@
 {
   "schemaVersion": 1,
   "source": "P7",
-  "updatedAt": "2026-12-02T13:26:32.274000+00:00",
+  "updatedAt": "2026-12-03T17:42:45.748000+00:00",
   "window": {
-    "from": "2026-11-26",
-    "to": "2026-12-02"
+    "from": "2026-11-28",
+    "to": "2026-12-04"
   },
   "quality": {
-    "total": 40,
-    "kept": 30,
-    "excluded": 10,
-    "outsideRange": 7,
-    "madOutliers": 3
+    "total": 27,
+    "kept": 24,
+    "excluded": 3,
+    "outsideRange": 3,
+    "madOutliers": 0
   },
   "cats": {
     "tangyuan": {
@@ -247,7 +247,7 @@
         "date": "2026-12-02",
         "kg": 6.679
       },
-      "visits7d": 12,
+      "visits7d": 10,
       "medianDurationSeconds7d": 139.5
     },
     "doubao": {
@@ -483,8 +483,8 @@
         "date": "2026-12-02",
         "kg": 4.91
       },
-      "visits7d": 18,
-      "medianDurationSeconds7d": 35.5
+      "visits7d": 14,
+      "medianDurationSeconds7d": 34.0
     }
   }
 }
