@@ -1,8 +1,8 @@
 {
   "version": 1,
   "source": "codex-profile-service",
-  "generatedAt": "2026-12-03T17:42:52.161697+00:00",
-  "totalTokens": 24208237489,
+  "generatedAt": "2026-12-04T22:56:30.715695+00:00",
+  "totalTokens": 24787539821,
   "daily": [
     {
       "date": "2025-12-29",
@@ -1102,7 +1102,11 @@
     },
     {
       "date": "2026-12-02",
-      "totalTokens": 32657926
+      "totalTokens": 379856853
+    },
+    {
+      "date": "2026-12-03",
+      "totalTokens": 232103405
     }
   ],
   "archivedThrough": "2026-10-24",
@@ -1110,9 +1114,9 @@
     "version": 1,
     "source": "codex-analytics-credits",
     "scope": "primary-codex-surfaces",
-    "generatedAt": "2026-12-03T17:42:52.162800+00:00",
+    "generatedAt": "2026-12-04T22:56:30.716353+00:00",
     "startDate": "2026-10-25",
-    "throughDate": "2026-12-02",
+    "throughDate": "2026-12-03",
     "daily": [
       {
         "date": "2026-10-25",
@@ -1408,7 +1412,7 @@
         "cachedInputTokens": 47827712,
         "outputTokens": 176277,
         "totalTokens": 50134485,
-        "credits": "1355.3631334999998"
+        "credits": "1355.3631335000002"
       },
       {
         "date": "2026-12-01",
@@ -1416,15 +1420,23 @@
         "cachedInputTokens": 516898560,
         "outputTokens": 1253413,
         "totalTokens": 526813892,
-        "credits": "16072.3358595"
+        "credits": "16072.335859499997"
       },
       {
         "date": "2026-12-02",
-        "uncachedInputTokens": 6700547,
-        "cachedInputTokens": 371037312,
-        "outputTokens": 852033,
-        "totalTokens": 378589892,
-        "credits": "9417.168505999998"
+        "uncachedInputTokens": 6811085,
+        "cachedInputTokens": 378424192,
+        "outputTokens": 870373,
+        "totalTokens": 386105650,
+        "credits": "9634.045535999996"
+      },
+      {
+        "date": "2026-12-03",
+        "uncachedInputTokens": 4258665,
+        "cachedInputTokens": 205309824,
+        "outputTokens": 467435,
+        "totalTokens": 210035924,
+        "credits": "6157.376056"
       }
     ]
   }
