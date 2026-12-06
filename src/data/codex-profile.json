@@ -1,7 +1,7 @@
 {
   "version": 1,
   "source": "codex-profile-service",
-  "generatedAt": "2026-12-05T22:33:18.956177+00:00",
+  "generatedAt": "2026-12-06T14:42:12.029877+00:00",
   "totalTokens": 24787539821,
   "daily": [
     {
@@ -1114,7 +1114,7 @@
     "version": 1,
     "source": "codex-analytics-credits",
     "scope": "primary-codex-surfaces",
-    "generatedAt": "2026-12-05T22:33:18.956701+00:00",
+    "generatedAt": "2026-12-06T14:42:12.030787+00:00",
     "startDate": "2026-10-25",
     "throughDate": "2026-12-03",
     "daily": [
@@ -1412,7 +1412,7 @@
         "cachedInputTokens": 47827712,
         "outputTokens": 176277,
         "totalTokens": 50134485,
-        "credits": "1355.3631335000002"
+        "credits": "1355.3631335"
       },
       {
         "date": "2026-12-01",
