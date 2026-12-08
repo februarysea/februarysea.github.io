@@ -3,7 +3,7 @@
   "accountHash": "fad74173ebd3d59ffc4adf92ea841e9f4fb132632425674831d47af231d525a5",
   "catalogHash": "4fda20c4ca4eee2b7a0189b672bc207d5db0fe9cda7bf34c030b1561e8fed25d",
   "fromMs": 1788607588072,
-  "checkedThroughMs": 1796596406356,
+  "checkedThroughMs": 1796705120720,
   "sessions": {
     "3d463ef4c9b8f929dc6e3a4de90ecca4b18647ed4a7b251774bcf34596eea6f7": {
       "date": "2026-09-15",
@@ -200,8 +200,8 @@
     "596fb6e8d6ac21144f7c91fd18f33465a64d5d8c47b203a99d22d3d277e98308": {
       "date": "2026-09-15",
       "position": 1,
-      "summaryHash": "e37a4542f89d9617588e7956ddf49376e0f77b93932ef1348d0c4ac4899380cf",
-      "verifiedAtMs": 1796106118713,
+      "summaryHash": "30067621c405b00765151daee9fdb75bc593b078c5e8e8c21fd0d99e5bcc0e8a",
+      "verifiedAtMs": 1796705120720,
       "missingSinceMs": null,
       "sets": [
         {
@@ -431,8 +431,8 @@
     "a30669b5d873e348450a94da36294cdf44481e1c0fe296ef3de247372c9836c3": {
       "date": "2026-09-17",
       "position": 3,
-      "summaryHash": "89431736df870810f27ef0603f90f92dae3b4cefac1d04adb0c1c577094720e3",
-      "verifiedAtMs": 1796217995012,
+      "summaryHash": "33641e89d96e7f3d68407f73b1e6374408a5d43535ffe6fcc7b78d261134713e",
+      "verifiedAtMs": 1796705120720,
       "missingSinceMs": null,
       "sets": [
         {
@@ -563,8 +563,8 @@
     "0988d4bcc7b6ab63435192aa310b9fe54305e0b65b42703b65c4a1bd4a4c77ef": {
       "date": "2026-09-18",
       "position": 4,
-      "summaryHash": "d14e07161db8f7f355f20dd4948c8ca47f592f4a581836733cf1d5992dd0c33e",
-      "verifiedAtMs": 1796596406356,
+      "summaryHash": "c5194e438bf806afda69e55e5c48323ec7d52360c7c47c5586b5c7f1c4e77f58",
+      "verifiedAtMs": 1796705120720,
       "missingSinceMs": null,
       "sets": [
         {
@@ -836,8 +836,8 @@
     "3b1873a7ccf6bec1b708cfde365930554698f654c0fd531d982784662a31b643": {
       "date": "2026-09-18",
       "position": 6,
-      "summaryHash": "b2f848df4003da5dc56b2ef9cde12a240761095cf6bfc779b77100d96bf8a045",
-      "verifiedAtMs": 1796106118713,
+      "summaryHash": "5b6f115a57b25db7b9349f247fa43587a4c1c9f64a56b5a5ca1957538f660c71",
+      "verifiedAtMs": 1796705120720,
       "missingSinceMs": null,
       "sets": [
         {
@@ -917,8 +917,8 @@
     "27ae3e6aa6d77ebcc416cc9ebe9c9e4c6eb73bb46da9bf66764569ceff5a8ac2": {
       "date": "2026-09-23",
       "position": 7,
-      "summaryHash": "098b068246aeca5e1b211648078485ca3fb259186069d42375bd0b5729c63dbf",
-      "verifiedAtMs": 1796217995012,
+      "summaryHash": "a17bb3a7036b53a648005fe03d2e1de5bffe1632d71f1c2e0641e139a07f0361",
+      "verifiedAtMs": 1796705120720,
       "missingSinceMs": null,
       "sets": [
         {
@@ -1118,8 +1118,8 @@
     "8ec09d8e975416ec982cad07ce2a238ca189cd990821dfb323cdb1c553bf9e1b": {
       "date": "2026-09-23",
       "position": 8,
-      "summaryHash": "aebc3694b5c42524688dc5772c319bd9228cf2571781e3a7738a5a4ca6283911",
-      "verifiedAtMs": 1796217995012,
+      "summaryHash": "c715e297547c85bab89464a3643fba458e00949cc0b00b7ab0ec94b097665313",
+      "verifiedAtMs": 1796705120720,
       "missingSinceMs": null,
       "sets": [
         {
@@ -1403,8 +1403,8 @@
     "512fd8ab7a1bb65b185d8d43d99633418d6cc594d075cfd172d1fd6cd4c6ab56": {
       "date": "2026-09-28",
       "position": 10,
-      "summaryHash": "ad1b08efb2ea2beb2b59462a97dec03445d3f7f86fa68811a93314bd8ef2b1d5",
-      "verifiedAtMs": 1796596406356,
+      "summaryHash": "cce9aec4978497627c7d1054e759748f103d710e90462c7ce93aed8e842e254c",
+      "verifiedAtMs": 1796705120720,
       "missingSinceMs": null,
       "sets": [
         {
@@ -1640,8 +1640,8 @@
     "5be0592fcf18b9e3dc12dc4241f913205b5f3f34e47e907628a46fb4b339039a": {
       "date": "2026-10-20",
       "position": 12,
-      "summaryHash": "c15055d07c1697f865d2c9d21a3d685a005acbb5e6132f2af8a0ef71eb277450",
-      "verifiedAtMs": 1796217995012,
+      "summaryHash": "11b95ff7e36c64391dfcbc7d3e40cd52cd0239a1979f565320191ef70c05744a",
+      "verifiedAtMs": 1796705120720,
       "missingSinceMs": null,
       "sets": [
         {
@@ -1844,8 +1844,8 @@
     "6bdd73f1ff6d55dde1870dbdbfb4e05fd671e5680ef22dbbb6e06a51a1327b81": {
       "date": "2026-10-20",
       "position": 13,
-      "summaryHash": "125c2581762d9f89cd63d35a08447ca6c28ba795752aeb65540cba44274a6053",
-      "verifiedAtMs": 1796596406356,
+      "summaryHash": "36f14a6957ae165c8e5c3e7fbcde464b9a4cb0ac2f926fd8baecb73042c723f2",
+      "verifiedAtMs": 1796705120720,
       "missingSinceMs": null,
       "sets": [
         {
@@ -1958,8 +1958,8 @@
     "6f20f439dcfa3d990857200a4f19e3f9b134a4efec9f6de6db3974e5149116e5": {
       "date": "2026-10-20",
       "position": 14,
-      "summaryHash": "0dbf53460eb1918d5f0ef40c291dd2f01f2f2853bb16e119ff22488f2b00b179",
-      "verifiedAtMs": 1796106118713,
+      "summaryHash": "000f1724f65cba170fb54c564562718224f8a7fc282997049c39ecda9fde5b5c",
+      "verifiedAtMs": 1796705120720,
       "missingSinceMs": null,
       "sets": [
         {
@@ -2318,8 +2318,8 @@
     "3f52cf94d8a38eb6b6d11b4e4eed56bdfb2cf8d05826d89fae0b1663add8f7cd": {
       "date": "2026-10-22",
       "position": 16,
-      "summaryHash": "66a1270aa635f5933defd41144b1ab6f464e18d0b0c87d54611c520d51a61965",
-      "verifiedAtMs": 1796217995012,
+      "summaryHash": "5b78e9c19f323367c8c4d22aefd922bacac84c7caf6a80ffe625109ce1fcb716",
+      "verifiedAtMs": 1796705120720,
       "missingSinceMs": null,
       "sets": [
         {
@@ -2462,8 +2462,8 @@
     "c3335ccfdb16e0407a4cd34a3fdb9cad874dbd9439dd6a0ab00e7e8612cb7c23": {
       "date": "2026-10-22",
       "position": 17,
-      "summaryHash": "cd9a12c8e2998a7a3337b8be4fe89d8880517d7d3bbeb6bb0c2a0753b0c30f0c",
-      "verifiedAtMs": 1796217995012,
+      "summaryHash": "44d62fa1582d2ad32e44aeb8d89eeb77916413a044b9c7d672a51a87ec92fdf1",
+      "verifiedAtMs": 1796705120720,
       "missingSinceMs": null,
       "sets": [
         {
@@ -2606,8 +2606,8 @@
     "2a5c7782561f4852e861b1181b0890d88fc2931cdaea0b679eb182796741b836": {
       "date": "2026-10-22",
       "position": 18,
-      "summaryHash": "44a0bcd1e8850d557851ce8506d229723035568e4f5c41e733cf12a2f4eed3c2",
-      "verifiedAtMs": 1796106118713,
+      "summaryHash": "84a04af1788aef8f8b3c8a49187785e9bb885f79412b0447632b1d3870e2c130",
+      "verifiedAtMs": 1796705120720,
       "missingSinceMs": null,
       "sets": [
         {
@@ -2942,8 +2942,8 @@
     "9a2808a5c81f1f45980378084d234250268504a284068c0cb15fb7fb7e6658c4": {
       "date": "2026-10-25",
       "position": 20,
-      "summaryHash": "51e1041983cd5dd703bb220b47e4f38501539ed7148ffd8a27d5359053b91575",
-      "verifiedAtMs": 1796217995012,
+      "summaryHash": "f886dcc800147bab62829cf7d197458bb1f54e8773f16e2f1694ab6b0620f3c5",
+      "verifiedAtMs": 1796705120720,
       "missingSinceMs": null,
       "sets": [
         {
@@ -3086,8 +3086,8 @@
     "66a8e754ae29c4b980d9f03f0af81d88a24d03bbee3eabb7da2e128b817e6766": {
       "date": "2026-10-25",
       "position": 21,
-      "summaryHash": "41c48d36acaf18f24d32ba1267580e7070e544727e05fabdba3e98afd94ef28d",
-      "verifiedAtMs": 1796596406356,
+      "summaryHash": "37487e135cffcc62377b98ff8255a879b308db26d43a1cc968d44b14d1fb89e5",
+      "verifiedAtMs": 1796705120720,
       "missingSinceMs": null,
       "sets": [
         {
@@ -3206,8 +3206,8 @@
     "3a5af0ebc2ed0b860ee818da4c7db0ec6f8d8ea1a95bd7f284f30b9adc856689": {
       "date": "2026-10-25",
       "position": 22,
-      "summaryHash": "9a3ba33f9e668e529d58bd902b90fcebfa127ea96d3042218975a9fb421e539b",
-      "verifiedAtMs": 1796217995012,
+      "summaryHash": "079976614d8316ee5cc9ed27b6aeb8d91fe041903d5d2192e2f6b79285e5669b",
+      "verifiedAtMs": 1796705120720,
       "missingSinceMs": null,
       "sets": [
         {
@@ -3545,8 +3545,8 @@
     "ced61354d43a4f59960eea80d9b492f143fd82af7ab3644c064572ebe37add78": {
       "date": "2026-10-26",
       "position": 24,
-      "summaryHash": "03f3eb52aa7d11b9f7e18e8c7463edf99b23768b876c45adb2621594f5247244",
-      "verifiedAtMs": 1796217995012,
+      "summaryHash": "ee78ac5fc24421447ece01ff7f3d20dafccd2e29e001746cfc68f69ec0cb4c4f",
+      "verifiedAtMs": 1796705120720,
       "missingSinceMs": null,
       "sets": [
         {
@@ -3713,8 +3713,8 @@
     "81bdbd7d0c3a74d6276146b54a6743185390dc97e760b82297a31c7d52186996": {
       "date": "2026-10-26",
       "position": 25,
-      "summaryHash": "1fbb629627167fcd9bdf28504526c06d300b05ca3ea9f7879fec1f1dccb9fd7a",
-      "verifiedAtMs": 1796217995012,
+      "summaryHash": "1f1e126c717589843d98846af924b609f879ba6fb835d74a03e41c69e9644506",
+      "verifiedAtMs": 1796705120720,
       "missingSinceMs": null,
       "sets": [
         {
@@ -3881,8 +3881,8 @@
     "8bf04aa4f61b48c68c91ba8ed4a8dc06f8cf7cc19fa583701bc9b9723be3b0e3": {
       "date": "2026-10-26",
       "position": 26,
-      "summaryHash": "3958c8af32162ab8be094f1ee8cf14520bd45d3fb5434eadcd48c6a4a41fab36",
-      "verifiedAtMs": 1796106118713,
+      "summaryHash": "f71389b6c930a2493a380f54e8e8c30001e45b627a4cecaef545ef071e470271",
+      "verifiedAtMs": 1796705120720,
       "missingSinceMs": null,
       "sets": [
         {
@@ -4240,8 +4240,8 @@
     "2da55dedc8509534aa5569f597b7d7c15f3dc3517a5906c3dd018d7bf78df491": {
       "date": "2026-10-28",
       "position": 28,
-      "summaryHash": "a63d31e71cd8d8b9ae98c0aef215a24e192c4ff3a6eb987ecf4ea48a8e97ba9a",
-      "verifiedAtMs": 1796217995012,
+      "summaryHash": "2258ae3a856dac61b6dcc2773bb47792fd8a00db2a39945fcb56a809296fba66",
+      "verifiedAtMs": 1796705120720,
       "missingSinceMs": null,
       "sets": [
         {
@@ -4405,8 +4405,8 @@
     "4bf35701def3d9dfa42643c368ef44e51a5125c06266e426a04be13322d5fbb6": {
       "date": "2026-10-28",
       "position": 29,
-      "summaryHash": "208964a0abac6a2b3c190e8df2ad329b2ba907743083173a15241650eeea2569",
-      "verifiedAtMs": 1796596406356,
+      "summaryHash": "7c7f072bdf7776b1c4557dfd50b31238569b12b26368db791ee2c268f1009fd4",
+      "verifiedAtMs": 1796705120720,
       "missingSinceMs": null,
       "sets": [
         {
@@ -4525,8 +4525,8 @@
     "411df6ced6375970213ab104ea289f86c3aefb28c3c4b4d8d8e8015642bbb427": {
       "date": "2026-10-28",
       "position": 30,
-      "summaryHash": "a058d82b17902bacc5d05eb5a8755cbd7e2018e5aeeb5b27e2a329e8d494768c",
-      "verifiedAtMs": 1796217995012,
+      "summaryHash": "38455dfe9d13275dd97ee8831e3ee3c4f97866d056753a86bc8842b9a7646f98",
+      "verifiedAtMs": 1796705120720,
       "missingSinceMs": null,
       "sets": [
         {
@@ -4858,8 +4858,8 @@
     "b474a4376ad018ca82ae92175b2c8512b11db3d3815b9ffe499f737e4222289a": {
       "date": "2026-11-03",
       "position": 32,
-      "summaryHash": "b84805f18a8573113eb75663c76fa0f4d428d8bf2e79c197319b02830b9f59cc",
-      "verifiedAtMs": 1796217995012,
+      "summaryHash": "ffe71e9b7eef975fe12ffa206bcdfd2b8ec32b852a59ddb62fc055345c93b63f",
+      "verifiedAtMs": 1796705120720,
       "missingSinceMs": null,
       "sets": [
         {
@@ -5026,8 +5026,8 @@
     "f1d7058c80fb6775927d7b24f9a02d940d90ab90c94e5e40ad041a5967560692": {
       "date": "2026-11-03",
       "position": 33,
-      "summaryHash": "a3bff29bfbe76ca8b527443818daa640b51848e6a2d96a70b4120e18bc63bc62",
-      "verifiedAtMs": 1796217995012,
+      "summaryHash": "76a5b41d153aa7d521b2067e7bee7e0897c323288dab4ca735286feea4f0a53c",
+      "verifiedAtMs": 1796705120720,
       "missingSinceMs": null,
       "sets": [
         {
@@ -5194,8 +5194,8 @@
     "5b42a9c00f89857383ad1d49771d08538a640234875ec5a32265e552e13872ce": {
       "date": "2026-11-03",
       "position": 34,
-      "summaryHash": "b61867312c301db4ecdd594b32ded5c4adb32ca09214e9c9e2ea104155f8653a",
-      "verifiedAtMs": 1796106118713,
+      "summaryHash": "b1b2db2a39402f346e7a6f5b5b8122a639cc11f6bf1586da739fd8e63ab82dc5",
+      "verifiedAtMs": 1796705120720,
       "missingSinceMs": null,
       "sets": [
         {
@@ -5494,8 +5494,8 @@
     "6f46026ccf067e68bda087bbd3bf3b5ca493548dae7a160587777d7e4e280909": {
       "date": "2026-11-05",
       "position": 36,
-      "summaryHash": "2f59fd36cae5bf8c34d904b739e35b0c9a4d3f662b488eb9dbda926e04b96074",
-      "verifiedAtMs": 1796217995012,
+      "summaryHash": "c31ea8407ce4e44f80163d91547634429bca560e2b4a1cf48c051873949c9e68",
+      "verifiedAtMs": 1796705120720,
       "missingSinceMs": null,
       "sets": [
         {
@@ -5662,8 +5662,8 @@
     "9fc2f47f12895b17783a83a5dae5f239000cc9a3b5b5546dfa725e4375595197": {
       "date": "2026-11-05",
       "position": 37,
-      "summaryHash": "7619a816d184a9be161da58504dd6039073168de8397242b7332761a2dc7490e",
-      "verifiedAtMs": 1796596406356,
+      "summaryHash": "f0046b8d581df63d76bb5b3f523a43951a0f051cff97f553ac37ac87440fb5c9",
+      "verifiedAtMs": 1796705120720,
       "missingSinceMs": null,
       "sets": [
         {
@@ -5782,8 +5782,8 @@
     "a8fa8b3d7e009eccc9a188c58b79158c9f88b0b69ce7df1ec5ef19e265e15fa8": {
       "date": "2026-11-05",
       "position": 38,
-      "summaryHash": "9159e6de546055c03c7c8ca8b7dae051423ddcf539e8cb230b47caf9df0740dd",
-      "verifiedAtMs": 1796217995012,
+      "summaryHash": "c082594367a0a9048916a81818a323bd5c6e3c358c530de23b4cbf58c50acf3c",
+      "verifiedAtMs": 1796705120720,
       "missingSinceMs": null,
       "sets": [
         {
@@ -6136,8 +6136,8 @@
     "cc272b9ccb320eaf5a475a8e2ebdec66fdfa4634120500534363314fb095e96f": {
       "date": "2026-11-07",
       "position": 40,
-      "summaryHash": "5d568826f4f686bca547760b6ed10ceeccf6996963d624a5f707764f81d53f63",
-      "verifiedAtMs": 1796217995012,
+      "summaryHash": "8cececd8ea60d10b4539d221c7170605b7c1dde1a75f4515a01fad85e97c7d6d",
+      "verifiedAtMs": 1796705120720,
       "missingSinceMs": null,
       "sets": [
         {
@@ -6304,8 +6304,8 @@
     "463f3ceb8d9ee1db4269b8d8cd5c8029cd56d8f1eb4a99a91abc0ef2c65bce84": {
       "date": "2026-11-07",
       "position": 41,
-      "summaryHash": "4e4abb6f315cea9bb6574f8440cf0b3a3d1daae72d8f31bc8e79a0d22ee811d6",
-      "verifiedAtMs": 1796217995012,
+      "summaryHash": "8ada9d8e7221dd6de36c135dff5bd3bc52e573280b793b4b18e98a0c420bd21e",
+      "verifiedAtMs": 1796705120720,
       "missingSinceMs": null,
       "sets": [
         {
@@ -6475,8 +6475,8 @@
     "6121ac4ee14941ab25cb95437485b2db5975c910f303070945ddedf0ec86541a": {
       "date": "2026-11-09",
       "position": 42,
-      "summaryHash": "1d09ff60234985507fdda0604632443f7214b408086ab2533c5cd2e3744856f4",
-      "verifiedAtMs": 1796217995012,
+      "summaryHash": "c417dfc584eff455802d999b0447aaff0a11ab423043aee84baaf5ba6a19d808",
+      "verifiedAtMs": 1796705120720,
       "missingSinceMs": null,
       "sets": [
         {
@@ -6643,8 +6643,8 @@
     "f93464d684af017669375121ceef45a2323fac5484f8b2af375faa8272da2f40": {
       "date": "2026-11-09",
       "position": 43,
-      "summaryHash": "c6054f3a41dc5635cedb03e955f67a72092a5b5ef3926fdd3528f013d17ad2f6",
-      "verifiedAtMs": 1796596406356,
+      "summaryHash": "8464d444c0aab905105cf1ae27f6b5738360c6f80269cb50b0acd33f7e49d0e7",
+      "verifiedAtMs": 1796705120720,
       "missingSinceMs": null,
       "sets": [
         {
@@ -6787,8 +6787,8 @@
     "ca8dbda90873a538329218483a115f86303618ca6b2402ffccb17989a85e0566": {
       "date": "2026-11-09",
       "position": 44,
-      "summaryHash": "17e5ad14a4ff76c4be8b4e768a697bd4f11ebe1e3d12505157fbc2141ccdb247",
-      "verifiedAtMs": 1796319762309,
+      "summaryHash": "92713322924ed080d5b746f8ef0bd997aff3431a50f4a3156571287cdc8de4f2",
+      "verifiedAtMs": 1796705120720,
       "missingSinceMs": null,
       "sets": [
         {
@@ -7165,8 +7165,8 @@
     "74de11c17a35688e512df997c584fc3214953f513dad29326d637e72b755c722": {
       "date": "2026-11-11",
       "position": 46,
-      "summaryHash": "0eebb28f498aeced7b19418af784e04a8309ed61f19b1dbd845d7f9a6264fecf",
-      "verifiedAtMs": 1796217995012,
+      "summaryHash": "1436093bf8150212d3a6d8026a1d36d22705d8d74e8ecf7e3a340402cee022ea",
+      "verifiedAtMs": 1796705120720,
       "missingSinceMs": null,
       "sets": [
         {
@@ -7336,8 +7336,8 @@
     "b8b8c16e558aa0daa141192d10d0582e8e1252ce4ece86173801b1dc5f8f00e3": {
       "date": "2026-11-11",
       "position": 47,
-      "summaryHash": "aa6432393cecbc354aeaa9078a68c0e24042d033a0bd878e79b4b4ae28cfef11",
-      "verifiedAtMs": 1796217995012,
+      "summaryHash": "22adaf93fe6f55869b6decfeda376edef324b8cbf4c5da87128feae78d91930b",
+      "verifiedAtMs": 1796705120720,
       "missingSinceMs": null,
       "sets": [
         {
@@ -7504,8 +7504,8 @@
     "94ed97e1289598ce3e8ebfd563c39af35cb59b2b2f5debfbaf7db1bca76418ac": {
       "date": "2026-11-11",
       "position": 48,
-      "summaryHash": "63de49f1e48a304d2c2c3e103700bebe86eb22b72d9ba254f51cffe4992a740f",
-      "verifiedAtMs": 1796217995012,
+      "summaryHash": "c5ec806456d6d37488faf7e8146753c52308c90c51f4338df47ae617e6f93585",
+      "verifiedAtMs": 1796705120720,
       "missingSinceMs": null,
       "sets": [
         {
@@ -7882,8 +7882,8 @@
     "dddd33749534a659f92510ecc5ca2c7dbb96bfde0cf2951725eee403cb272c83": {
       "date": "2026-11-16",
       "position": 50,
-      "summaryHash": "ad53be865798352b7782f4c76fd47d46e856108bf2a6defbe186bca4bd4b329c",
-      "verifiedAtMs": 1796217995012,
+      "summaryHash": "b01cb2300ce4f4eb42eaaaa1f68f0946d72a6575ee71508c16f6a2075a2b0f44",
+      "verifiedAtMs": 1796705120720,
       "missingSinceMs": null,
       "sets": [
         {
@@ -8050,8 +8050,8 @@
     "63f524d3fd40100f397246c9a788fdca51b4d0a9bae43e3c4e53695711da1183": {
       "date": "2026-11-16",
       "position": 51,
-      "summaryHash": "ab596ade39e3cc349afa8d5a146a828157795e619e27f7ac16397161ae5d820c",
-      "verifiedAtMs": 1796596406356,
+      "summaryHash": "5f456149d3bd9b2f4955840ce628e4843e0f4b0073c9bf60b08091108e694fa7",
+      "verifiedAtMs": 1796705120720,
       "missingSinceMs": null,
       "sets": [
         {
@@ -8197,8 +8197,8 @@
     "015ade666a3ee963ff4c5409741abac18744625bacecbac81f75adc692034fe5": {
       "date": "2026-11-16",
       "position": 52,
-      "summaryHash": "1207f54f3ac12693017e5524582769643a9ac289606e0dc1c6ba35309ede8f1d",
-      "verifiedAtMs": 1796319762309,
+      "summaryHash": "280683c5e6fa6df0df14520e887bb6ff9522714cd61b3cec040e10833e4b565e",
+      "verifiedAtMs": 1796705120720,
       "missingSinceMs": null,
       "sets": [
         {
@@ -8287,8 +8287,8 @@
     "94f77790e761e480d4cea36cd8287561f1394a6f1cd94fc5803b5e56f6c97acf": {
       "date": "2026-11-18",
       "position": 53,
-      "summaryHash": "528acdb049287c4d2a64d51d187977cf2421ab737fc40fe35e23bc8161a53527",
-      "verifiedAtMs": 1796217995012,
+      "summaryHash": "e8ffdd7a5c510fb5ed66176f433679f7d6f419a5144087bd25d4badc525a9fa3",
+      "verifiedAtMs": 1796705120720,
       "missingSinceMs": null,
       "sets": [
         {
@@ -8455,8 +8455,8 @@
     "4480b6f8aa56c907f6527d0b3bbf2cd1cd5c5c6d5cbd6aebff21dd8169cd463f": {
       "date": "2026-11-18",
       "position": 54,
-      "summaryHash": "b7401e713e1e8a05cd03f036144a065f8bf3678ad19b48220483135eac321b73",
-      "verifiedAtMs": 1796217995012,
+      "summaryHash": "c0ad8342eaf7de88403445463c0f27e0cdca6a4eb45d41c0a7d8c53c50ea114e",
+      "verifiedAtMs": 1796705120720,
       "missingSinceMs": null,
       "sets": [
         {
@@ -8623,8 +8623,8 @@
     "b8a985b868ab4412613ab936707f90927aa194e2bf775743aa610d8f0839c7fb": {
       "date": "2026-11-18",
       "position": 55,
-      "summaryHash": "f6eab13f9ba0806da128612b95f7d8e5363703be129520248e9bb18311297544",
-      "verifiedAtMs": 1796217995012,
+      "summaryHash": "d786a1d6a1868bfef89cb74414ee80133437e5f865f1a108e2f6854f5f2a708e",
+      "verifiedAtMs": 1796705120720,
       "missingSinceMs": null,
       "sets": [
         {
@@ -8701,8 +8701,8 @@
     "5cb1294a0386bff97b8509c4965e237e3d62481a6d5a15acfad656a223255207": {
       "date": "2026-11-24",
       "position": 56,
-      "summaryHash": "63bc22b676c6ec690b27ba84eb40eeba915ec010fb639ed0a11010c9b3a84998",
-      "verifiedAtMs": 1796217995012,
+      "summaryHash": "e573109f2ea0eafd0998111ad074e925b5d8e3c6210f2e7d08a4b11a5db99eb0",
+      "verifiedAtMs": 1796705120720,
       "missingSinceMs": null,
       "sets": [
         {
@@ -8869,8 +8869,8 @@
     "9075bfc99f513cde7106f6603f85a89728ce115b37e0d3d9272559d4e55759b7": {
       "date": "2026-11-24",
       "position": 57,
-      "summaryHash": "e5a79ca586949b9bb6572fc167513e6f5c317536f0f6899973c1dbf6ebce33b1",
-      "verifiedAtMs": 1796596406356,
+      "summaryHash": "8fe3930868698fa9d4510b6c5187177462a4c050d22dd9a3caa73cff0df9190b",
+      "verifiedAtMs": 1796705120720,
       "missingSinceMs": null,
       "sets": [
         {
@@ -8989,8 +8989,8 @@
     "ec696b9efab56df88303734a5e1bfcdd79702362abfc84a848970e51c50dfc75": {
       "date": "2026-11-24",
       "position": 58,
-      "summaryHash": "580def0b0daf9b619da999b857593df534a83367c616811f9c947231d5d30ce8",
-      "verifiedAtMs": 1796596406356,
+      "summaryHash": "dcc8be174fc42aa5caac8355baa347b3f4d6efeec566e56580f3af454145ead4",
+      "verifiedAtMs": 1796705120720,
       "missingSinceMs": null,
       "sets": [
         {
@@ -9082,8 +9082,8 @@
     "3648bca62b9349aab612cf07d31efce79e3c0001d23e10f09b39993f877acdbd": {
       "date": "2026-11-27",
       "position": 59,
-      "summaryHash": "83d4f0dafe75c11f869615431501900bfa8caad4a65fe1057be075eeae2c8866",
-      "verifiedAtMs": 1796217995012,
+      "summaryHash": "fc2cdec04ae126d18cf3bf3407a80d4e3cff65f2d7b65d55a8ef98858682e7e3",
+      "verifiedAtMs": 1796705120720,
       "missingSinceMs": null,
       "sets": [
         {
@@ -9424,8 +9424,8 @@
     "52391890f59fe3e79f77eecfa5098987b7a32c968683f83b2edfb898488c73b9": {
       "date": "2026-11-27",
       "position": 61,
-      "summaryHash": "0539f292db8310d6deab4e896fde2c7ef428e898ea0ba00b6a28ccdc1270da96",
-      "verifiedAtMs": 1796217995012,
+      "summaryHash": "4f63fc49d7dae3eab35eef345767a351097d88e525b481635662538197d1265a",
+      "verifiedAtMs": 1796705120720,
       "missingSinceMs": null,
       "sets": [
         {
@@ -9514,8 +9514,8 @@
     "4360ad0f7941e2b647e949400a745648c7c3ce9783739d7c4b4ab1afc1b5ad34": {
       "date": "2026-11-29",
       "position": 62,
-      "summaryHash": "40f0a5fb79edcf9ec37fc0d01ce43c916777073fbe61e80a620ea98130e3d7ca",
-      "verifiedAtMs": 1796217995012,
+      "summaryHash": "1e4fdcc5e09e227908ec58bbc1cdf0f1630b9b8576819ca8bd39c2b4221ef489",
+      "verifiedAtMs": 1796705120720,
       "missingSinceMs": null,
       "sets": [
         {
@@ -9682,8 +9682,8 @@
     "0067b36ccb8ca929d5ab035cb3e6c52d079947a38ada3df4e65c59587da571c0": {
       "date": "2026-11-29",
       "position": 63,
-      "summaryHash": "5c10d16702f11162142ed997b0ca1d675010d3ab0e5ffd753b2bd709f52fc29e",
-      "verifiedAtMs": 1796217995012,
+      "summaryHash": "df02c7514f5f41a6057583014c957b41955ef27ab9564a8b0596a46d996e9ac4",
+      "verifiedAtMs": 1796705120720,
       "missingSinceMs": null,
       "sets": [
         {
@@ -9823,8 +9823,8 @@
     "c58f6ad5e38703d0203168f7ba61204b4dd67fae7e2dff56c331312e93683567": {
       "date": "2026-11-29",
       "position": 64,
-      "summaryHash": "25ad6b42416bdd5a3f1283d9dc0cc1beac60a07fac326bc5bbc658250bf9f44b",
-      "verifiedAtMs": 1796217995012,
+      "summaryHash": "ac8fce4bffe8fa342789c9d357e1531e8f20a0582af8b8562724ea6114b19b3e",
+      "verifiedAtMs": 1796705120720,
       "missingSinceMs": null,
       "sets": [
         {
@@ -9922,8 +9922,8 @@
     "bba653ce46cf469568030228b1965bbdd70498168dbd27fc140aa3d857ecfee9": {
       "date": "2026-12-02",
       "position": 65,
-      "summaryHash": "a4dd51e7fa0d90a4cb478279f751c9ffc7d4ac1a529f38d5e32f0e3ce46946e1",
-      "verifiedAtMs": 1796319762309,
+      "summaryHash": "1bc28ba7714699cbeacdb7bb003fd4d4f2b755e5453e53cb40038e07dc8898a8",
+      "verifiedAtMs": 1796705120720,
       "missingSinceMs": null,
       "sets": [
         {
@@ -10090,8 +10090,8 @@
     "b33487a1b107ecd7d9bd8a29ed59ae1de51c725b778a12b1db22482339c6116f": {
       "date": "2026-12-02",
       "position": 66,
-      "summaryHash": "3bb3f182fe32d7ce61153e4eb59f3c303bcbadf2ddf5411d3dde4ee155bab805",
-      "verifiedAtMs": 1796319762309,
+      "summaryHash": "f756bf2adb5fa695d3182cd1538e3c9e194f8d58acc22e42727823b5c19dcfc6",
+      "verifiedAtMs": 1796705120720,
       "missingSinceMs": null,
       "sets": [
         {
@@ -10258,8 +10258,8 @@
     "859cb207f13648c69da2a57a5599df57d0f45ca2d0bf440f7e105bca3c2fa380": {
       "date": "2026-12-02",
       "position": 67,
-      "summaryHash": "c7bdf5fbe9136a1769ed245249cb2cd70e72782910e2767f188f888bae7529c4",
-      "verifiedAtMs": 1796319762309,
+      "summaryHash": "783762e552e51418af9b371d553cc74e9ade947ad4ae0654e766fa5d1b990c6a",
+      "verifiedAtMs": 1796705120720,
       "missingSinceMs": null,
       "sets": [
         {
@@ -10331,6 +10331,270 @@
             },
             {
               "meanVelocityMps": 0.409
+            }
+          ]
+        }
+      ]
+    },
+    "37b97cb319f2292ca9099a4a780c7ae74c2de99a8802e00a20fb7d2db4c9dace": {
+      "date": "2026-12-07",
+      "position": 68,
+      "summaryHash": "04251272d3ef524668daa13f426f2a30c2aa398cd566b6e6b02eca10aa74ce7b",
+      "verifiedAtMs": 1796705120720,
+      "missingSinceMs": null,
+      "sets": [
+        {
+          "id": "set-6b3c194a07c184651012",
+          "exercise": "Squat",
+          "weightKg": 20,
+          "repCount": 10,
+          "work": false,
+          "reps": [
+            {
+              "meanVelocityMps": 0.684
+            },
+            {
+              "meanVelocityMps": 0.715
+            },
+            {
+              "meanVelocityMps": 0.683
+            },
+            {
+              "meanVelocityMps": 0.688
+            },
+            {
+              "meanVelocityMps": 0.708
+            },
+            {
+              "meanVelocityMps": 0.695
+            },
+            {
+              "meanVelocityMps": 0.703
+            },
+            {
+              "meanVelocityMps": 0.685
+            },
+            {
+              "meanVelocityMps": 0.67
+            },
+            {
+              "meanVelocityMps": 0.727
+            }
+          ]
+        },
+        {
+          "id": "set-b710ff24fc54418af8b8",
+          "exercise": "Squat",
+          "weightKg": 60,
+          "repCount": 5,
+          "work": false,
+          "reps": [
+            {
+              "meanVelocityMps": 0.598
+            },
+            {
+              "meanVelocityMps": 0.619
+            },
+            {
+              "meanVelocityMps": 0.615
+            },
+            {
+              "meanVelocityMps": 0.639
+            },
+            {
+              "meanVelocityMps": 0.645
+            }
+          ]
+        },
+        {
+          "id": "set-748602e506391dcfa98b",
+          "exercise": "Squat",
+          "weightKg": 100,
+          "repCount": 5,
+          "work": false,
+          "reps": [
+            {
+              "meanVelocityMps": 0.487
+            },
+            {
+              "meanVelocityMps": 0.516
+            },
+            {
+              "meanVelocityMps": 0.572
+            },
+            {
+              "meanVelocityMps": 0.522
+            },
+            {
+              "meanVelocityMps": 0.506
+            }
+          ]
+        },
+        {
+          "id": "set-b0210d066ebbed5a2524",
+          "exercise": "Squat",
+          "weightKg": 127.5,
+          "repCount": 5,
+          "work": true,
+          "reps": [
+            {
+              "meanVelocityMps": 0.492
+            },
+            {
+              "meanVelocityMps": 0.433
+            },
+            {
+              "meanVelocityMps": 0.399
+            },
+            {
+              "meanVelocityMps": 0.417
+            },
+            {
+              "meanVelocityMps": 0.358
+            }
+          ]
+        },
+        {
+          "id": "set-38902858a6f8f99d8f26",
+          "exercise": "Squat",
+          "weightKg": 127.5,
+          "repCount": 5,
+          "work": true,
+          "reps": [
+            {
+              "meanVelocityMps": 0.417
+            },
+            {
+              "meanVelocityMps": 0.492
+            },
+            {
+              "meanVelocityMps": 0.447
+            },
+            {
+              "meanVelocityMps": 0.418
+            },
+            {
+              "meanVelocityMps": 0.388
+            }
+          ]
+        },
+        {
+          "id": "set-e80ea957202366d98e53",
+          "exercise": "Squat",
+          "weightKg": 127.5,
+          "repCount": 5,
+          "work": true,
+          "reps": [
+            {
+              "meanVelocityMps": 0.371
+            },
+            {
+              "meanVelocityMps": 0.489
+            },
+            {
+              "meanVelocityMps": 0.463
+            },
+            {
+              "meanVelocityMps": 0.427
+            },
+            {
+              "meanVelocityMps": 0.406
+            }
+          ]
+        }
+      ]
+    },
+    "fb5ab51cf431763202e1db03a48c2cffe0d7b69e6870722f03233e8b83b4b9eb": {
+      "date": "2026-12-07",
+      "position": 69,
+      "summaryHash": "200190cd41fac497449ff20ce2338652850bf790025b349c1f8a90ccce3398ae",
+      "verifiedAtMs": 1796705120720,
+      "missingSinceMs": null,
+      "sets": [
+        {
+          "id": "set-08ba66472ee01b6631fa",
+          "exercise": "Overhead Press",
+          "weightKg": 40,
+          "repCount": 5,
+          "work": false,
+          "reps": [
+            {
+              "meanVelocityMps": 0.416
+            },
+            {
+              "meanVelocityMps": 0.519
+            },
+            {
+              "meanVelocityMps": 0.489
+            },
+            {
+              "meanVelocityMps": 0.421
+            },
+            {
+              "meanVelocityMps": 0.384
+            }
+          ]
+        },
+        {
+          "id": "set-257c9bf0916112c65e0e",
+          "exercise": "Overhead Press",
+          "weightKg": 20,
+          "repCount": 10,
+          "work": false,
+          "reps": [
+            {
+              "meanVelocityMps": 0.528
+            },
+            {
+              "meanVelocityMps": 0.595
+            },
+            {
+              "meanVelocityMps": 0.588
+            },
+            {
+              "meanVelocityMps": 0.735
+            },
+            {
+              "meanVelocityMps": 0.653
+            },
+            {
+              "meanVelocityMps": 0.611
+            },
+            {
+              "meanVelocityMps": 0.643
+            },
+            {
+              "meanVelocityMps": 0.59
+            },
+            {
+              "meanVelocityMps": 0.584
+            },
+            {
+              "meanVelocityMps": 0.63
+            }
+          ]
+        },
+        {
+          "id": "set-144013d9bc9a61df4cfa",
+          "exercise": "Overhead Press",
+          "weightKg": 50,
+          "repCount": 5,
+          "work": true,
+          "reps": [
+            {
+              "meanVelocityMps": 0.328
+            },
+            {
+              "meanVelocityMps": 0.383
+            },
+            {
+              "meanVelocityMps": 0.301
+            },
+            {
+              "meanVelocityMps": 0.323
+            },
+            {
+              "meanVelocityMps": 0.262
             }
           ]
         }

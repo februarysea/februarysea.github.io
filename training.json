@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
   "timezone": "Asia/Shanghai",
-  "updatedAt": "2026-12-06T22:33:26.356000+00:00",
+  "updatedAt": "2026-12-08T04:45:20.720000+00:00",
   "coverage": {
     "from": "2026-09-05T19:26:28.072000+08:00",
-    "to": "2026-12-07T06:33:26.356000+08:00"
+    "to": "2026-12-08T12:45:20.720000+08:00"
   },
   "sessions": [
     {
@@ -9847,6 +9847,258 @@
             },
             {
               "meanVelocityMps": 0.409
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "day-2026-12-07",
+      "date": "2026-12-07",
+      "sets": [
+        {
+          "id": "set-6b3c194a07c184651012",
+          "exercise": "Squat",
+          "weightKg": 20,
+          "repCount": 10,
+          "work": false,
+          "reps": [
+            {
+              "meanVelocityMps": 0.684
+            },
+            {
+              "meanVelocityMps": 0.715
+            },
+            {
+              "meanVelocityMps": 0.683
+            },
+            {
+              "meanVelocityMps": 0.688
+            },
+            {
+              "meanVelocityMps": 0.708
+            },
+            {
+              "meanVelocityMps": 0.695
+            },
+            {
+              "meanVelocityMps": 0.703
+            },
+            {
+              "meanVelocityMps": 0.685
+            },
+            {
+              "meanVelocityMps": 0.67
+            },
+            {
+              "meanVelocityMps": 0.727
+            }
+          ]
+        },
+        {
+          "id": "set-b710ff24fc54418af8b8",
+          "exercise": "Squat",
+          "weightKg": 60,
+          "repCount": 5,
+          "work": false,
+          "reps": [
+            {
+              "meanVelocityMps": 0.598
+            },
+            {
+              "meanVelocityMps": 0.619
+            },
+            {
+              "meanVelocityMps": 0.615
+            },
+            {
+              "meanVelocityMps": 0.639
+            },
+            {
+              "meanVelocityMps": 0.645
+            }
+          ]
+        },
+        {
+          "id": "set-748602e506391dcfa98b",
+          "exercise": "Squat",
+          "weightKg": 100,
+          "repCount": 5,
+          "work": false,
+          "reps": [
+            {
+              "meanVelocityMps": 0.487
+            },
+            {
+              "meanVelocityMps": 0.516
+            },
+            {
+              "meanVelocityMps": 0.572
+            },
+            {
+              "meanVelocityMps": 0.522
+            },
+            {
+              "meanVelocityMps": 0.506
+            }
+          ]
+        },
+        {
+          "id": "set-b0210d066ebbed5a2524",
+          "exercise": "Squat",
+          "weightKg": 127.5,
+          "repCount": 5,
+          "work": true,
+          "reps": [
+            {
+              "meanVelocityMps": 0.492
+            },
+            {
+              "meanVelocityMps": 0.433
+            },
+            {
+              "meanVelocityMps": 0.399
+            },
+            {
+              "meanVelocityMps": 0.417
+            },
+            {
+              "meanVelocityMps": 0.358
+            }
+          ]
+        },
+        {
+          "id": "set-38902858a6f8f99d8f26",
+          "exercise": "Squat",
+          "weightKg": 127.5,
+          "repCount": 5,
+          "work": true,
+          "reps": [
+            {
+              "meanVelocityMps": 0.417
+            },
+            {
+              "meanVelocityMps": 0.492
+            },
+            {
+              "meanVelocityMps": 0.447
+            },
+            {
+              "meanVelocityMps": 0.418
+            },
+            {
+              "meanVelocityMps": 0.388
+            }
+          ]
+        },
+        {
+          "id": "set-e80ea957202366d98e53",
+          "exercise": "Squat",
+          "weightKg": 127.5,
+          "repCount": 5,
+          "work": true,
+          "reps": [
+            {
+              "meanVelocityMps": 0.371
+            },
+            {
+              "meanVelocityMps": 0.489
+            },
+            {
+              "meanVelocityMps": 0.463
+            },
+            {
+              "meanVelocityMps": 0.427
+            },
+            {
+              "meanVelocityMps": 0.406
+            }
+          ]
+        },
+        {
+          "id": "set-08ba66472ee01b6631fa",
+          "exercise": "Overhead Press",
+          "weightKg": 40,
+          "repCount": 5,
+          "work": false,
+          "reps": [
+            {
+              "meanVelocityMps": 0.416
+            },
+            {
+              "meanVelocityMps": 0.519
+            },
+            {
+              "meanVelocityMps": 0.489
+            },
+            {
+              "meanVelocityMps": 0.421
+            },
+            {
+              "meanVelocityMps": 0.384
+            }
+          ]
+        },
+        {
+          "id": "set-257c9bf0916112c65e0e",
+          "exercise": "Overhead Press",
+          "weightKg": 20,
+          "repCount": 10,
+          "work": false,
+          "reps": [
+            {
+              "meanVelocityMps": 0.528
+            },
+            {
+              "meanVelocityMps": 0.595
+            },
+            {
+              "meanVelocityMps": 0.588
+            },
+            {
+              "meanVelocityMps": 0.735
+            },
+            {
+              "meanVelocityMps": 0.653
+            },
+            {
+              "meanVelocityMps": 0.611
+            },
+            {
+              "meanVelocityMps": 0.643
+            },
+            {
+              "meanVelocityMps": 0.59
+            },
+            {
+              "meanVelocityMps": 0.584
+            },
+            {
+              "meanVelocityMps": 0.63
+            }
+          ]
+        },
+        {
+          "id": "set-144013d9bc9a61df4cfa",
+          "exercise": "Overhead Press",
+          "weightKg": 50,
+          "repCount": 5,
+          "work": true,
+          "reps": [
+            {
+              "meanVelocityMps": 0.328
+            },
+            {
+              "meanVelocityMps": 0.383
+            },
+            {
+              "meanVelocityMps": 0.301
+            },
+            {
+              "meanVelocityMps": 0.323
+            },
+            {
+              "meanVelocityMps": 0.262
             }
           ]
         }
