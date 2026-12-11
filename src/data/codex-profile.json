@@ -1,7 +1,7 @@
 {
   "version": 1,
   "source": "codex-profile-service",
-  "generatedAt": "2026-12-10T06:02:08.164338+00:00",
+  "generatedAt": "2026-12-11T07:52:56.101468+00:00",
   "totalTokens": 25400935566,
   "daily": [
     {
@@ -1126,9 +1126,9 @@
     "version": 1,
     "source": "codex-analytics-credits",
     "scope": "primary-codex-surfaces",
-    "generatedAt": "2026-12-10T06:02:08.165124+00:00",
+    "generatedAt": "2026-12-11T07:52:56.102325+00:00",
     "startDate": "2026-10-25",
-    "throughDate": "2026-12-09",
+    "throughDate": "2026-12-10",
     "daily": [
       {
         "date": "2026-10-25",
@@ -1464,7 +1464,7 @@
         "cachedInputTokens": 297609728,
         "outputTokens": 678904,
         "totalTokens": 304478392,
-        "credits": "7351.804532"
+        "credits": "7351.804532000001"
       },
       {
         "date": "2026-12-08",
@@ -1472,7 +1472,7 @@
         "cachedInputTokens": 398402048,
         "outputTokens": 1070244,
         "totalTokens": 409308052,
-        "credits": "6669.235921"
+        "credits": "6669.2359209999995"
       },
       {
         "date": "2026-12-09",
@@ -1481,6 +1481,14 @@
         "outputTokens": 576905,
         "totalTokens": 217617024,
         "credits": "5258.209091"
+      },
+      {
+        "date": "2026-12-10",
+        "uncachedInputTokens": 4060558,
+        "cachedInputTokens": 94572416,
+        "outputTokens": 242593,
+        "totalTokens": 98875567,
+        "credits": "2336.8516935"
       }
     ]
   }
