@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "deviceHash": "e0c1171ba6482084f284bcbf95a6374190954a7557e70797732d3a186a1498c2",
-  "updatedAt": "2026-12-13T06:11:01.963000+00:00",
+  "updatedAt": "2026-12-14T05:59:48.539000+00:00",
   "events": {
     "8e0c0bf03390ea1a7c7ce5806a78a3e61374b738e216a897658a043d90c7bb24": {
       "date": "2026-10-19",
@@ -1868,6 +1868,36 @@
       "kg": 6.896,
       "seconds": 169,
       "order": 5
+    },
+    "00a749a7fb5179a1119607fd016387cff38dabd6bbe6b86e743d982f4b8632d6": {
+      "date": "2026-12-13",
+      "kg": 4.817,
+      "seconds": 25,
+      "order": 6
+    },
+    "b9605878220d2a125b5750dbe4b055fbbb91c4f4390d490ae1e29c8df2c009a8": {
+      "date": "2026-12-13",
+      "kg": 4.917,
+      "seconds": 47,
+      "order": 7
+    },
+    "32d670448cfa92c5d5c6bcf77b2adee949772492c95ee70ee9d138e08f2d2ad8": {
+      "date": "2026-12-14",
+      "kg": 4.918,
+      "seconds": 31,
+      "order": 0
+    },
+    "ffd6c11d39cd6e1bf4818873516561d2e9a569d01af4f457f2c7b61c3f9da06a": {
+      "date": "2026-12-14",
+      "kg": 3.345,
+      "seconds": 18,
+      "order": 1
+    },
+    "e5a934ba3afd3c0417efa5c0269eb9245b6bc18884140da9561d8eb4ea637e5b": {
+      "date": "2026-12-14",
+      "kg": 6.923,
+      "seconds": 150,
+      "order": 2
     }
   }
 }
