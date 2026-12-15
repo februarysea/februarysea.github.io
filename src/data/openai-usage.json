@@ -1,9 +1,9 @@
 {
   "version": 1,
   "source": "openai-organization-completions",
-  "generatedAt": "2026-12-14T05:59:46.564797+00:00",
+  "generatedAt": "2026-12-15T12:22:24.567005+00:00",
   "startDate": "2026-11-03",
-  "throughDate": "2026-12-14",
+  "throughDate": "2026-12-15",
   "daily": [
     {
       "date": "2026-11-03",
@@ -356,12 +356,23 @@
       "models": [
         {
           "model": "gpt-5.4-mini-2026-03-17",
-          "inputTokens": 326617,
-          "cachedInputTokens": 101888,
-          "outputTokens": 39042,
-          "requests": 11
+          "inputTokens": 385658,
+          "cachedInputTokens": 126848,
+          "outputTokens": 45209,
+          "requests": 13
+        },
+        {
+          "model": "gpt-6.3-astra",
+          "inputTokens": 6336836,
+          "cachedInputTokens": 4424708,
+          "outputTokens": 222333,
+          "requests": 200
         }
       ]
+    },
+    {
+      "date": "2026-12-15",
+      "models": []
     }
   ]
 }
