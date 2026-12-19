@@ -1,8 +1,8 @@
 {
   "version": 1,
   "source": "codex-profile-service",
-  "generatedAt": "2026-12-18T20:15:39.182469+00:00",
-  "totalTokens": 29992228645,
+  "generatedAt": "2026-12-19T19:27:47.775291+00:00",
+  "totalTokens": 30663272543,
   "daily": [
     {
       "date": "2025-12-29",
@@ -1154,7 +1154,11 @@
     },
     {
       "date": "2026-12-18",
-      "totalTokens": 298716648
+      "totalTokens": 616955678
+    },
+    {
+      "date": "2026-12-19",
+      "totalTokens": 352804868
     }
   ],
   "archivedThrough": "2026-10-24",
@@ -1162,9 +1166,9 @@
     "version": 1,
     "source": "codex-analytics-credits",
     "scope": "primary-codex-surfaces",
-    "generatedAt": "2026-12-18T20:15:39.182999+00:00",
+    "generatedAt": "2026-12-19T19:27:47.776099+00:00",
     "startDate": "2026-10-25",
-    "throughDate": "2026-12-18",
+    "throughDate": "2026-12-19",
     "daily": [
       {
         "date": "2026-10-25",
@@ -1532,7 +1536,7 @@
         "cachedInputTokens": 2092777216,
         "outputTokens": 6603157,
         "totalTokens": 2127009700,
-        "credits": "65284.1554895"
+        "credits": "65284.155489500015"
       },
       {
         "date": "2026-12-13",
@@ -1564,7 +1568,7 @@
         "cachedInputTokens": 88746731,
         "outputTokens": 286601,
         "totalTokens": 90891591,
-        "credits": "1964.61417775"
+        "credits": "1964.6141777499995"
       },
       {
         "date": "2026-12-17",
@@ -1576,11 +1580,19 @@
       },
       {
         "date": "2026-12-18",
-        "uncachedInputTokens": 7193714,
-        "cachedInputTokens": 341873499,
-        "outputTokens": 1836864,
-        "totalTokens": 350904077,
-        "credits": "8426.804268"
+        "uncachedInputTokens": 12134872,
+        "cachedInputTokens": 632987346,
+        "outputTokens": 3653809,
+        "totalTokens": 648776027,
+        "credits": "14153.049082750002"
+      },
+      {
+        "date": "2026-12-19",
+        "uncachedInputTokens": 4663961,
+        "cachedInputTokens": 304169356,
+        "outputTokens": 1489823,
+        "totalTokens": 310323140,
+        "credits": "5743.47115525"
       }
     ]
   }
