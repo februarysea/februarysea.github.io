@@ -3,13 +3,13 @@
   "accountHash": "fad74173ebd3d59ffc4adf92ea841e9f4fb132632425674831d47af231d525a5",
   "catalogHash": "4fda20c4ca4eee2b7a0189b672bc207d5db0fe9cda7bf34c030b1561e8fed25d",
   "fromMs": 1788607588072,
-  "checkedThroughMs": 1797795801094,
+  "checkedThroughMs": 1797893313003,
   "sessions": {
     "3d463ef4c9b8f929dc6e3a4de90ecca4b18647ed4a7b251774bcf34596eea6f7": {
       "date": "2026-09-15",
       "position": 0,
       "summaryHash": "d321f1a682ce15c8965f924a8c36e4dc96013f3d3ba2f0cef44d0b507f93db9d",
-      "verifiedAtMs": 1797227983545,
+      "verifiedAtMs": 1797893313003,
       "missingSinceMs": null,
       "sets": [
         {
@@ -7586,7 +7586,7 @@
       "date": "2026-11-11",
       "position": 49,
       "summaryHash": "f49481fa9e2fe779189bc475d343e34775e40120f57defdde544b73a024d0f88",
-      "verifiedAtMs": 1797227983545,
+      "verifiedAtMs": 1797893313003,
       "missingSinceMs": null,
       "sets": [
         {
@@ -9251,7 +9251,7 @@
       "date": "2026-11-27",
       "position": 60,
       "summaryHash": "04637dfe9353f1a4b82c2449da51453eb886a635c067a8994a3c8453edc3b0da",
-      "verifiedAtMs": 1797227983545,
+      "verifiedAtMs": 1797893313003,
       "missingSinceMs": null,
       "sets": [
         {
