@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "deviceHash": "e0c1171ba6482084f284bcbf95a6374190954a7557e70797732d3a186a1498c2",
-  "updatedAt": "2026-12-20T19:43:21.069000+00:00",
+  "updatedAt": "2026-12-21T22:48:32.761000+00:00",
   "events": {
     "8e0c0bf03390ea1a7c7ce5806a78a3e61374b738e216a897658a043d90c7bb24": {
       "date": "2026-10-19",
@@ -2198,6 +2198,72 @@
       "kg": 5.065,
       "seconds": 27,
       "order": 0
+    },
+    "430876b8af05786a4ef107d9587fbbfbd468d4402c06a38c7bb18eb941ae4b75": {
+      "date": "2026-12-21",
+      "kg": 5.022,
+      "seconds": 27,
+      "order": 1
+    },
+    "2a62db2409c49e90f019bba515ff33adf15b787527d5b9bc8ff03790971dab31": {
+      "date": "2026-12-21",
+      "kg": 6.818,
+      "seconds": 141,
+      "order": 2
+    },
+    "ecc11b2834dee5a034e12b18b31786710c01c608e87bda77347fcd3c2b39c673": {
+      "date": "2026-12-21",
+      "kg": 2.894,
+      "seconds": 23,
+      "order": 3
+    },
+    "28a180d60c399851584f788a88224d426124ed34d0fcc352884566a4bed6535b": {
+      "date": "2026-12-21",
+      "kg": 6.813,
+      "seconds": 128,
+      "order": 4
+    },
+    "36228921aabfb4115d01bd8f4b68d86bcd49a9f2156e04662d203597d23f877a": {
+      "date": "2026-12-21",
+      "kg": 4.975,
+      "seconds": 27,
+      "order": 5
+    },
+    "3a1eb3e939819f06748627fd446b19c611c3972c5d6196842a6a8e85f46811c1": {
+      "date": "2026-12-21",
+      "kg": 4.932,
+      "seconds": 40,
+      "order": 6
+    },
+    "915da6c2efdcd371345b9704c04b1f241d05031a6c9233d44ac75c893de0ac8d": {
+      "date": "2026-12-21",
+      "kg": 4.932,
+      "seconds": 31,
+      "order": 7
+    },
+    "013d102cfbf4f2d601374db75d57923aaa9415a691118d14e9da1b14f06c0cd4": {
+      "date": "2026-12-21",
+      "kg": 5.005,
+      "seconds": 34,
+      "order": 8
+    },
+    "98032aa3bf3ec9616a5fc2cd8848375312d938c2fefb33ea71422bd80f431ca0": {
+      "date": "2026-12-22",
+      "kg": 4.969,
+      "seconds": 46,
+      "order": 0
+    },
+    "949d1a3c63e8dac66e4581cd4db4b5174f0e30acdfa9fa189579fddc076cf186": {
+      "date": "2026-12-22",
+      "kg": 1.503,
+      "seconds": 15,
+      "order": 1
+    },
+    "e69b37325674539455193ce4820d13d3bf84071472f9c73935683f8c62f25c36": {
+      "date": "2026-12-22",
+      "kg": 5.042,
+      "seconds": 32,
+      "order": 2
     }
   }
 }
