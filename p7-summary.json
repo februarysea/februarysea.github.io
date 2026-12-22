@@ -1,17 +1,17 @@
 {
   "schemaVersion": 1,
   "source": "P7",
-  "updatedAt": "2026-12-21T22:48:32.761000+00:00",
+  "updatedAt": "2026-12-22T21:12:28.343000+00:00",
   "window": {
-    "from": "2026-12-16",
-    "to": "2026-12-22"
+    "from": "2026-12-17",
+    "to": "2026-12-23"
   },
   "quality": {
-    "total": 49,
-    "kept": 38,
-    "excluded": 11,
+    "total": 47,
+    "kept": 37,
+    "excluded": 10,
     "outsideRange": 9,
-    "madOutliers": 2
+    "madOutliers": 1
   },
   "cats": {
     "tangyuan": {
@@ -326,11 +326,16 @@
           "date": "2026-12-21",
           "kg": 6.8155,
           "samples": 2
+        },
+        {
+          "date": "2026-12-22",
+          "kg": 6.716,
+          "samples": 2
         }
       ],
       "latestMeasurement": {
-        "date": "2026-12-21",
-        "kg": 6.813
+        "date": "2026-12-22",
+        "kg": 6.736
       },
       "visits7d": 10,
       "medianDurationSeconds7d": 136.5
@@ -655,16 +660,16 @@
         },
         {
           "date": "2026-12-22",
-          "kg": 5.0055,
-          "samples": 2
+          "kg": 5.001,
+          "samples": 5
         }
       ],
       "latestMeasurement": {
         "date": "2026-12-22",
-        "kg": 5.042
+        "kg": 5.044
       },
-      "visits7d": 28,
-      "medianDurationSeconds7d": 32.5
+      "visits7d": 27,
+      "medianDurationSeconds7d": 32
     }
   }
 }
