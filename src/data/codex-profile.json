@@ -1,8 +1,8 @@
 {
   "version": 1,
   "source": "codex-profile-service",
-  "generatedAt": "2026-12-22T21:12:34.740259+00:00",
-  "totalTokens": 33010262042,
+  "generatedAt": "2026-12-23T20:59:31.686500+00:00",
+  "totalTokens": 34886167815,
   "daily": [
     {
       "date": "2025-12-29",
@@ -1170,7 +1170,11 @@
     },
     {
       "date": "2026-12-22",
-      "totalTokens": 94281974
+      "totalTokens": 1626701289
+    },
+    {
+      "date": "2026-12-23",
+      "totalTokens": 343486458
     }
   ],
   "archivedThrough": "2026-10-24",
@@ -1178,9 +1182,9 @@
     "version": 1,
     "source": "codex-analytics-credits",
     "scope": "primary-codex-surfaces",
-    "generatedAt": "2026-12-22T21:12:34.740716+00:00",
+    "generatedAt": "2026-12-23T20:59:31.687243+00:00",
     "startDate": "2026-10-25",
-    "throughDate": "2026-12-22",
+    "throughDate": "2026-12-23",
     "daily": [
       {
         "date": "2026-10-25",
@@ -1580,7 +1584,7 @@
         "cachedInputTokens": 88746731,
         "outputTokens": 286601,
         "totalTokens": 90891591,
-        "credits": "1964.61417775"
+        "credits": "1964.6141777500002"
       },
       {
         "date": "2026-12-17",
@@ -1596,7 +1600,7 @@
         "cachedInputTokens": 632987346,
         "outputTokens": 3653809,
         "totalTokens": 648776027,
-        "credits": "14153.04908275"
+        "credits": "14153.049082749994"
       },
       {
         "date": "2026-12-19",
@@ -1604,7 +1608,7 @@
         "cachedInputTokens": 874106076,
         "outputTokens": 3342186,
         "totalTokens": 889920096,
-        "credits": "15782.59400725"
+        "credits": "15782.594007249998"
       },
       {
         "date": "2026-12-20",
@@ -1624,11 +1628,19 @@
       },
       {
         "date": "2026-12-22",
-        "uncachedInputTokens": 6397098,
-        "cachedInputTokens": 295669003,
-        "outputTokens": 858196,
-        "totalTokens": 302924297,
-        "credits": "6361.162436"
+        "uncachedInputTokens": 26672720,
+        "cachedInputTokens": 1590647971,
+        "outputTokens": 4432687,
+        "totalTokens": 1621753378,
+        "credits": "27953.686891000012"
+      },
+      {
+        "date": "2026-12-23",
+        "uncachedInputTokens": 5061050,
+        "cachedInputTokens": 294147544,
+        "outputTokens": 856378,
+        "totalTokens": 300064972,
+        "credits": "4922.932827499999"
       }
     ]
   }
