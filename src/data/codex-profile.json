@@ -1,8 +1,8 @@
 {
   "version": 1,
   "source": "codex-profile-service",
-  "generatedAt": "2026-12-24T20:58:37.588210+00:00",
-  "totalTokens": 34986531126,
+  "generatedAt": "2026-12-25T21:01:47.782652+00:00",
+  "totalTokens": 35060664450,
   "daily": [
     {
       "date": "2025-12-29",
@@ -1179,6 +1179,10 @@
     {
       "date": "2026-12-24",
       "totalTokens": 39859631
+    },
+    {
+      "date": "2026-12-25",
+      "totalTokens": 74133324
     }
   ],
   "archivedThrough": "2026-10-24",
@@ -1186,9 +1190,9 @@
     "version": 1,
     "source": "codex-analytics-credits",
     "scope": "primary-codex-surfaces",
-    "generatedAt": "2026-12-24T20:58:37.588716+00:00",
+    "generatedAt": "2026-12-25T21:01:47.783211+00:00",
     "startDate": "2026-10-25",
-    "throughDate": "2026-12-24",
+    "throughDate": "2026-12-25",
     "daily": [
       {
         "date": "2026-10-25",
@@ -1612,7 +1616,7 @@
         "cachedInputTokens": 874106076,
         "outputTokens": 3342186,
         "totalTokens": 889920096,
-        "credits": "15782.594007249994"
+        "credits": "15782.59400725"
       },
       {
         "date": "2026-12-20",
@@ -1620,7 +1624,7 @@
         "cachedInputTokens": 1668422968,
         "outputTokens": 5480423,
         "totalTokens": 1702947291,
-        "credits": "55002.47318275"
+        "credits": "55002.47318275001"
       },
       {
         "date": "2026-12-21",
@@ -1628,7 +1632,7 @@
         "cachedInputTokens": 18650945,
         "outputTokens": 75863,
         "totalTokens": 19762269,
-        "credits": "692.9525525"
+        "credits": "692.9525524999999"
       },
       {
         "date": "2026-12-22",
@@ -1653,6 +1657,14 @@
         "outputTokens": 55602,
         "totalTokens": 16684185,
         "credits": "655.5853347499999"
+      },
+      {
+        "date": "2026-12-25",
+        "uncachedInputTokens": 2363231,
+        "cachedInputTokens": 74719389,
+        "outputTokens": 260564,
+        "totalTokens": 77343184,
+        "credits": "2750.6805135"
       }
     ]
   }
