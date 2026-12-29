@@ -3,13 +3,13 @@
   "accountHash": "fad74173ebd3d59ffc4adf92ea841e9f4fb132632425674831d47af231d525a5",
   "catalogHash": "4fda20c4ca4eee2b7a0189b672bc207d5db0fe9cda7bf34c030b1561e8fed25d",
   "fromMs": 1788607588072,
-  "checkedThroughMs": 1798503819026,
+  "checkedThroughMs": 1798581525222,
   "sessions": {
     "3d463ef4c9b8f929dc6e3a4de90ecca4b18647ed4a7b251774bcf34596eea6f7": {
       "date": "2026-09-15",
       "position": 0,
-      "summaryHash": "d321f1a682ce15c8965f924a8c36e4dc96013f3d3ba2f0cef44d0b507f93db9d",
-      "verifiedAtMs": 1798503819026,
+      "summaryHash": "3e62cc1b8d21a82bb0f1f68f5a54fc3a97096cd5498702663d6d4e9f87c14292",
+      "verifiedAtMs": 1798581525222,
       "missingSinceMs": null,
       "sets": [
         {
@@ -201,7 +201,7 @@
       "date": "2026-09-15",
       "position": 1,
       "summaryHash": "30067621c405b00765151daee9fdb75bc593b078c5e8e8c21fd0d99e5bcc0e8a",
-      "verifiedAtMs": 1797973966108,
+      "verifiedAtMs": 1798581525222,
       "missingSinceMs": null,
       "sets": [
         {
@@ -564,7 +564,7 @@
       "date": "2026-09-18",
       "position": 4,
       "summaryHash": "c5194e438bf806afda69e55e5c48323ec7d52360c7c47c5586b5c7f1c4e77f58",
-      "verifiedAtMs": 1797973966108,
+      "verifiedAtMs": 1798581525222,
       "missingSinceMs": null,
       "sets": [
         {
@@ -837,7 +837,7 @@
       "date": "2026-09-18",
       "position": 6,
       "summaryHash": "5b6f115a57b25db7b9349f247fa43587a4c1c9f64a56b5a5ca1957538f660c71",
-      "verifiedAtMs": 1797973966108,
+      "verifiedAtMs": 1798581525222,
       "missingSinceMs": null,
       "sets": [
         {
@@ -1118,8 +1118,8 @@
     "8ec09d8e975416ec982cad07ce2a238ca189cd990821dfb323cdb1c553bf9e1b": {
       "date": "2026-09-23",
       "position": 8,
-      "summaryHash": "c715e297547c85bab89464a3643fba458e00949cc0b00b7ab0ec94b097665313",
-      "verifiedAtMs": 1797973966108,
+      "summaryHash": "57bfa7dacebd78375783183881a9432c2d94050147bd9dd01efb1e437b14b05c",
+      "verifiedAtMs": 1798581525222,
       "missingSinceMs": null,
       "sets": [
         {
@@ -1404,7 +1404,7 @@
       "date": "2026-09-28",
       "position": 10,
       "summaryHash": "cce9aec4978497627c7d1054e759748f103d710e90462c7ce93aed8e842e254c",
-      "verifiedAtMs": 1797973966108,
+      "verifiedAtMs": 1798581525222,
       "missingSinceMs": null,
       "sets": [
         {
@@ -1845,7 +1845,7 @@
       "date": "2026-10-20",
       "position": 13,
       "summaryHash": "36f14a6957ae165c8e5c3e7fbcde464b9a4cb0ac2f926fd8baecb73042c723f2",
-      "verifiedAtMs": 1797973966108,
+      "verifiedAtMs": 1798581525222,
       "missingSinceMs": null,
       "sets": [
         {
@@ -1959,7 +1959,7 @@
       "date": "2026-10-20",
       "position": 14,
       "summaryHash": "000f1724f65cba170fb54c564562718224f8a7fc282997049c39ecda9fde5b5c",
-      "verifiedAtMs": 1797973966108,
+      "verifiedAtMs": 1798581525222,
       "missingSinceMs": null,
       "sets": [
         {
@@ -2463,7 +2463,7 @@
       "date": "2026-10-22",
       "position": 17,
       "summaryHash": "44d62fa1582d2ad32e44aeb8d89eeb77916413a044b9c7d672a51a87ec92fdf1",
-      "verifiedAtMs": 1797973966108,
+      "verifiedAtMs": 1798581525222,
       "missingSinceMs": null,
       "sets": [
         {
@@ -2607,7 +2607,7 @@
       "date": "2026-10-22",
       "position": 18,
       "summaryHash": "84a04af1788aef8f8b3c8a49187785e9bb885f79412b0447632b1d3870e2c130",
-      "verifiedAtMs": 1797973966108,
+      "verifiedAtMs": 1798581525222,
       "missingSinceMs": null,
       "sets": [
         {
@@ -3087,7 +3087,7 @@
       "date": "2026-10-25",
       "position": 21,
       "summaryHash": "37487e135cffcc62377b98ff8255a879b308db26d43a1cc968d44b14d1fb89e5",
-      "verifiedAtMs": 1797973966108,
+      "verifiedAtMs": 1798581525222,
       "missingSinceMs": null,
       "sets": [
         {
@@ -3207,7 +3207,7 @@
       "date": "2026-10-25",
       "position": 22,
       "summaryHash": "079976614d8316ee5cc9ed27b6aeb8d91fe041903d5d2192e2f6b79285e5669b",
-      "verifiedAtMs": 1797973966108,
+      "verifiedAtMs": 1798581525222,
       "missingSinceMs": null,
       "sets": [
         {
@@ -3714,7 +3714,7 @@
       "date": "2026-10-26",
       "position": 25,
       "summaryHash": "1f1e126c717589843d98846af924b609f879ba6fb835d74a03e41c69e9644506",
-      "verifiedAtMs": 1797973966108,
+      "verifiedAtMs": 1798581525222,
       "missingSinceMs": null,
       "sets": [
         {
@@ -3882,7 +3882,7 @@
       "date": "2026-10-26",
       "position": 26,
       "summaryHash": "f71389b6c930a2493a380f54e8e8c30001e45b627a4cecaef545ef071e470271",
-      "verifiedAtMs": 1797973966108,
+      "verifiedAtMs": 1798581525222,
       "missingSinceMs": null,
       "sets": [
         {
@@ -4406,7 +4406,7 @@
       "date": "2026-10-28",
       "position": 29,
       "summaryHash": "7c7f072bdf7776b1c4557dfd50b31238569b12b26368db791ee2c268f1009fd4",
-      "verifiedAtMs": 1797973966108,
+      "verifiedAtMs": 1798581525222,
       "missingSinceMs": null,
       "sets": [
         {
@@ -4526,7 +4526,7 @@
       "date": "2026-10-28",
       "position": 30,
       "summaryHash": "38455dfe9d13275dd97ee8831e3ee3c4f97866d056753a86bc8842b9a7646f98",
-      "verifiedAtMs": 1797973966108,
+      "verifiedAtMs": 1798581525222,
       "missingSinceMs": null,
       "sets": [
         {
@@ -5027,7 +5027,7 @@
       "date": "2026-11-03",
       "position": 33,
       "summaryHash": "76a5b41d153aa7d521b2067e7bee7e0897c323288dab4ca735286feea4f0a53c",
-      "verifiedAtMs": 1797973966108,
+      "verifiedAtMs": 1798581525222,
       "missingSinceMs": null,
       "sets": [
         {
@@ -5195,7 +5195,7 @@
       "date": "2026-11-03",
       "position": 34,
       "summaryHash": "b1b2db2a39402f346e7a6f5b5b8122a639cc11f6bf1586da739fd8e63ab82dc5",
-      "verifiedAtMs": 1797973966108,
+      "verifiedAtMs": 1798581525222,
       "missingSinceMs": null,
       "sets": [
         {
@@ -5663,7 +5663,7 @@
       "date": "2026-11-05",
       "position": 37,
       "summaryHash": "f0046b8d581df63d76bb5b3f523a43951a0f051cff97f553ac37ac87440fb5c9",
-      "verifiedAtMs": 1797973966108,
+      "verifiedAtMs": 1798581525222,
       "missingSinceMs": null,
       "sets": [
         {
@@ -5783,7 +5783,7 @@
       "date": "2026-11-05",
       "position": 38,
       "summaryHash": "c082594367a0a9048916a81818a323bd5c6e3c358c530de23b4cbf58c50acf3c",
-      "verifiedAtMs": 1797973966108,
+      "verifiedAtMs": 1798581525222,
       "missingSinceMs": null,
       "sets": [
         {
@@ -6305,7 +6305,7 @@
       "date": "2026-11-07",
       "position": 41,
       "summaryHash": "8ada9d8e7221dd6de36c135dff5bd3bc52e573280b793b4b18e98a0c420bd21e",
-      "verifiedAtMs": 1797973966108,
+      "verifiedAtMs": 1798581525222,
       "missingSinceMs": null,
       "sets": [
         {
@@ -6644,7 +6644,7 @@
       "date": "2026-11-09",
       "position": 43,
       "summaryHash": "8464d444c0aab905105cf1ae27f6b5738360c6f80269cb50b0acd33f7e49d0e7",
-      "verifiedAtMs": 1797973966108,
+      "verifiedAtMs": 1798581525222,
       "missingSinceMs": null,
       "sets": [
         {
@@ -6788,7 +6788,7 @@
       "date": "2026-11-09",
       "position": 44,
       "summaryHash": "92713322924ed080d5b746f8ef0bd997aff3431a50f4a3156571287cdc8de4f2",
-      "verifiedAtMs": 1797973966108,
+      "verifiedAtMs": 1798581525222,
       "missingSinceMs": null,
       "sets": [
         {
@@ -7337,7 +7337,7 @@
       "date": "2026-11-11",
       "position": 47,
       "summaryHash": "22adaf93fe6f55869b6decfeda376edef324b8cbf4c5da87128feae78d91930b",
-      "verifiedAtMs": 1797973966108,
+      "verifiedAtMs": 1798581525222,
       "missingSinceMs": null,
       "sets": [
         {
@@ -7505,7 +7505,7 @@
       "date": "2026-11-11",
       "position": 48,
       "summaryHash": "c5ec806456d6d37488faf7e8146753c52308c90c51f4338df47ae617e6f93585",
-      "verifiedAtMs": 1797973966108,
+      "verifiedAtMs": 1798581525222,
       "missingSinceMs": null,
       "sets": [
         {
@@ -8051,7 +8051,7 @@
       "date": "2026-11-16",
       "position": 51,
       "summaryHash": "5f456149d3bd9b2f4955840ce628e4843e0f4b0073c9bf60b08091108e694fa7",
-      "verifiedAtMs": 1797973966108,
+      "verifiedAtMs": 1798581525222,
       "missingSinceMs": null,
       "sets": [
         {
@@ -8198,7 +8198,7 @@
       "date": "2026-11-16",
       "position": 52,
       "summaryHash": "280683c5e6fa6df0df14520e887bb6ff9522714cd61b3cec040e10833e4b565e",
-      "verifiedAtMs": 1797973966108,
+      "verifiedAtMs": 1798581525222,
       "missingSinceMs": null,
       "sets": [
         {
@@ -8456,7 +8456,7 @@
       "date": "2026-11-18",
       "position": 54,
       "summaryHash": "c0ad8342eaf7de88403445463c0f27e0cdca6a4eb45d41c0a7d8c53c50ea114e",
-      "verifiedAtMs": 1797973966108,
+      "verifiedAtMs": 1798581525222,
       "missingSinceMs": null,
       "sets": [
         {
@@ -8624,7 +8624,7 @@
       "date": "2026-11-18",
       "position": 55,
       "summaryHash": "d786a1d6a1868bfef89cb74414ee80133437e5f865f1a108e2f6854f5f2a708e",
-      "verifiedAtMs": 1797973966108,
+      "verifiedAtMs": 1798581525222,
       "missingSinceMs": null,
       "sets": [
         {
@@ -8870,7 +8870,7 @@
       "date": "2026-11-24",
       "position": 57,
       "summaryHash": "8fe3930868698fa9d4510b6c5187177462a4c050d22dd9a3caa73cff0df9190b",
-      "verifiedAtMs": 1797973966108,
+      "verifiedAtMs": 1798581525222,
       "missingSinceMs": null,
       "sets": [
         {
@@ -8990,7 +8990,7 @@
       "date": "2026-11-24",
       "position": 58,
       "summaryHash": "dcc8be174fc42aa5caac8355baa347b3f4d6efeec566e56580f3af454145ead4",
-      "verifiedAtMs": 1797973966108,
+      "verifiedAtMs": 1798581525222,
       "missingSinceMs": null,
       "sets": [
         {
@@ -9250,8 +9250,8 @@
     "94b27ae36f3be4325d2703cb5d59656ed5f378c790df987576021dab61b2a112": {
       "date": "2026-11-27",
       "position": 60,
-      "summaryHash": "04637dfe9353f1a4b82c2449da51453eb886a635c067a8994a3c8453edc3b0da",
-      "verifiedAtMs": 1798503819026,
+      "summaryHash": "86517f36438ef54386be9755ec73bbd7d7ec751d818b97ee76af20ba9d816362",
+      "verifiedAtMs": 1798581525222,
       "missingSinceMs": null,
       "sets": [
         {
@@ -9425,7 +9425,7 @@
       "date": "2026-11-27",
       "position": 61,
       "summaryHash": "4f63fc49d7dae3eab35eef345767a351097d88e525b481635662538197d1265a",
-      "verifiedAtMs": 1797973966108,
+      "verifiedAtMs": 1798581525222,
       "missingSinceMs": null,
       "sets": [
         {
@@ -9683,7 +9683,7 @@
       "date": "2026-11-29",
       "position": 63,
       "summaryHash": "df02c7514f5f41a6057583014c957b41955ef27ab9564a8b0596a46d996e9ac4",
-      "verifiedAtMs": 1797973966108,
+      "verifiedAtMs": 1798581525222,
       "missingSinceMs": null,
       "sets": [
         {
@@ -9824,7 +9824,7 @@
       "date": "2026-11-29",
       "position": 64,
       "summaryHash": "ac8fce4bffe8fa342789c9d357e1531e8f20a0582af8b8562724ea6114b19b3e",
-      "verifiedAtMs": 1797973966108,
+      "verifiedAtMs": 1798581525222,
       "missingSinceMs": null,
       "sets": [
         {
@@ -10091,7 +10091,7 @@
       "date": "2026-12-02",
       "position": 66,
       "summaryHash": "f756bf2adb5fa695d3182cd1538e3c9e194f8d58acc22e42727823b5c19dcfc6",
-      "verifiedAtMs": 1797973966108,
+      "verifiedAtMs": 1798581525222,
       "missingSinceMs": null,
       "sets": [
         {
@@ -10259,7 +10259,7 @@
       "date": "2026-12-02",
       "position": 67,
       "summaryHash": "783762e552e51418af9b371d553cc74e9ade947ad4ae0654e766fa5d1b990c6a",
-      "verifiedAtMs": 1797973966108,
+      "verifiedAtMs": 1798581525222,
       "missingSinceMs": null,
       "sets": [
         {
@@ -10850,6 +10850,171 @@
             },
             {
               "meanVelocityMps": 0.511
+            }
+          ]
+        }
+      ]
+    },
+    "78f2e9076ff88a2ab3f2e40c56f1239b010abfcb87da1d41a799afe1c2a93f8d": {
+      "date": "2026-12-29",
+      "position": 73,
+      "summaryHash": "00437c97889166ad025e6347c90f290f2c96508e805d34aa13e7cb26bb961bc6",
+      "verifiedAtMs": 1798581525222,
+      "missingSinceMs": null,
+      "sets": [
+        {
+          "id": "set-c04e1c7eb55953d1ec8e",
+          "exercise": "Row",
+          "weightKg": 40,
+          "repCount": 5,
+          "work": true,
+          "reps": [
+            {
+              "meanVelocityMps": 0.692
+            },
+            {
+              "meanVelocityMps": 0.691
+            },
+            {
+              "meanVelocityMps": 0.67
+            },
+            {
+              "meanVelocityMps": 0.633
+            },
+            {
+              "meanVelocityMps": 0.767
+            }
+          ]
+        },
+        {
+          "id": "set-555eca05714ba79146be",
+          "exercise": "Row",
+          "weightKg": 40,
+          "repCount": 6,
+          "work": true,
+          "reps": [
+            {
+              "meanVelocityMps": 0.6
+            },
+            {
+              "meanVelocityMps": 0.566
+            },
+            {
+              "meanVelocityMps": 0.613
+            },
+            {
+              "meanVelocityMps": 0.681
+            },
+            {
+              "meanVelocityMps": 0.618
+            },
+            {
+              "meanVelocityMps": 0.386
+            }
+          ]
+        },
+        {
+          "id": "set-18ab8717ea0100a40a75",
+          "exercise": "Row",
+          "weightKg": 40,
+          "repCount": 5,
+          "work": true,
+          "reps": [
+            {
+              "meanVelocityMps": 0.586
+            },
+            {
+              "meanVelocityMps": 0.69
+            },
+            {
+              "meanVelocityMps": 0.797
+            },
+            {
+              "meanVelocityMps": 0.758
+            },
+            {
+              "meanVelocityMps": 0.85
+            }
+          ]
+        }
+      ]
+    },
+    "36cc9364d589b02418b5c68bd35d9008ae3514c46122d4c957858e7a2e018390": {
+      "date": "2026-12-29",
+      "position": 74,
+      "summaryHash": "841fb774e55f26463cc81d3de65f28b8471cf983cf72aebad0a962ee3c1ae1fb",
+      "verifiedAtMs": 1798581525222,
+      "missingSinceMs": null,
+      "sets": [
+        {
+          "id": "set-e73de9abc81df68a1ba5",
+          "exercise": "Bench Press",
+          "weightKg": 80,
+          "repCount": 5,
+          "work": true,
+          "reps": [
+            {
+              "meanVelocityMps": 0.319
+            },
+            {
+              "meanVelocityMps": 0.319
+            },
+            {
+              "meanVelocityMps": 0.325
+            },
+            {
+              "meanVelocityMps": 0.33
+            },
+            {
+              "meanVelocityMps": 0.275
+            }
+          ]
+        },
+        {
+          "id": "set-16f4bb9c2815f35e58c5",
+          "exercise": "Bench Press",
+          "weightKg": 80,
+          "repCount": 5,
+          "work": true,
+          "reps": [
+            {
+              "meanVelocityMps": 0.366
+            },
+            {
+              "meanVelocityMps": 0.383
+            },
+            {
+              "meanVelocityMps": 0.383
+            },
+            {
+              "meanVelocityMps": 0.343
+            },
+            {
+              "meanVelocityMps": 0.282
+            }
+          ]
+        },
+        {
+          "id": "set-0d7e69880e243add77ce",
+          "exercise": "Bench Press",
+          "weightKg": 80,
+          "repCount": 5,
+          "work": true,
+          "reps": [
+            {
+              "meanVelocityMps": 0.39
+            },
+            {
+              "meanVelocityMps": 0.412
+            },
+            {
+              "meanVelocityMps": 0.447
+            },
+            {
+              "meanVelocityMps": 0.314
+            },
+            {
+              "meanVelocityMps": 0.234
             }
           ]
         }
