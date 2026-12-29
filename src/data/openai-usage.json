@@ -1,9 +1,9 @@
 {
   "version": 1,
   "source": "openai-organization-completions",
-  "generatedAt": "2026-12-27T20:17:33.214170+00:00",
+  "generatedAt": "2026-12-29T00:23:37.106970+00:00",
   "startDate": "2026-11-03",
-  "throughDate": "2026-12-27",
+  "throughDate": "2026-12-29",
   "daily": [
     {
       "date": "2026-11-03",
@@ -451,6 +451,14 @@
     },
     {
       "date": "2026-12-27",
+      "models": []
+    },
+    {
+      "date": "2026-12-28",
+      "models": []
+    },
+    {
+      "date": "2026-12-29",
       "models": []
     }
   ]
