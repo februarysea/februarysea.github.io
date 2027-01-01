@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "deviceHash": "e0c1171ba6482084f284bcbf95a6374190954a7557e70797732d3a186a1498c2",
-  "updatedAt": "2026-12-25T21:01:42.757000+00:00",
+  "updatedAt": "2027-01-01T21:54:32.858000+00:00",
   "events": {
     "8e0c0bf03390ea1a7c7ce5806a78a3e61374b738e216a897658a043d90c7bb24": {
       "date": "2026-10-19",
@@ -2450,6 +2450,300 @@
       "kg": 4.861,
       "seconds": 47,
       "order": 0
+    },
+    "03ccd5eb5368200afbc7739ab059a1bfdcbdabb631b09911b5e8eb5d44fffaf4": {
+      "date": "2026-12-27",
+      "kg": 1.442,
+      "seconds": 32,
+      "order": 0
+    },
+    "5712431a81ca3c8c355ea1e9c9ab930b054a0bc8f78125d321610856d151a38b": {
+      "date": "2026-12-27",
+      "kg": 4.846,
+      "seconds": 50,
+      "order": 1
+    },
+    "468d20c70feb39fc6b3db713f53fb5747c6a0b9a01c873d278bf2967dd3ba98b": {
+      "date": "2026-12-27",
+      "kg": 6.904,
+      "seconds": 176,
+      "order": 2
+    },
+    "47bfe75fbb30b2f8ab7238ec12b40d06d7bc8f7de41705eb1da4675e0a42a8eb": {
+      "date": "2026-12-27",
+      "kg": 6.846,
+      "seconds": 36,
+      "order": 3
+    },
+    "21abaf1bea35846216528098602eae7c4d94b29850bcccf17f9261b4a4177da4": {
+      "date": "2026-12-27",
+      "kg": 4.972,
+      "seconds": 21,
+      "order": 4
+    },
+    "2cf7a386eaf2cb9761b6490fb77c3496a8aa3737e171770d616cac36c3ee0611": {
+      "date": "2026-12-27",
+      "kg": 2.66,
+      "seconds": 32,
+      "order": 5
+    },
+    "ee39238de31a77f27df536e3ea74296c1f304206c715811ebe8e69c48b782a27": {
+      "date": "2026-12-27",
+      "kg": 4.856,
+      "seconds": 28,
+      "order": 6
+    },
+    "15e816d021efa3ddfe8f105eb8c06ccd1d59cc3bbd5f7b2134608f3a0e5e1fce": {
+      "date": "2026-12-27",
+      "kg": 4.667,
+      "seconds": 25,
+      "order": 7
+    },
+    "c1d31ffe6771a6be5bb832e51ba7480ab0e94357a7b554c3d98e09b349a96e20": {
+      "date": "2026-12-27",
+      "kg": 5.053,
+      "seconds": 32,
+      "order": 8
+    },
+    "e8a68321486d58a3c893c968f79a581795f67c7345308d4f32392d6a7bc2b63f": {
+      "date": "2026-12-27",
+      "kg": 6.763,
+      "seconds": 195,
+      "order": 9
+    },
+    "3c90a3f0fcdcbbed425e82a2b5ff9d70bceaa4a37e43846a8d01f1d415cc5e5f": {
+      "date": "2026-12-28",
+      "kg": 6.746,
+      "seconds": 87,
+      "order": 0
+    },
+    "3a18766d3633328c85f31bd34375efcf93cc2cfc3ecadf88aff9531c094b408a": {
+      "date": "2026-12-28",
+      "kg": 6.812,
+      "seconds": 51,
+      "order": 1
+    },
+    "1c93a2631796d688ad290b70522c0b911c4f81994825683f433340bc9adfa425": {
+      "date": "2026-12-28",
+      "kg": 4.909,
+      "seconds": 33,
+      "order": 2
+    },
+    "e2e7276330d0e4eb9bfc980e4dac6a74bcc3b561ac2e3d57e956c79fd280f7f2": {
+      "date": "2026-12-28",
+      "kg": 4.993,
+      "seconds": 31,
+      "order": 3
+    },
+    "d5c0b527687f50d2ee517703b184ea319f4b0c0d55a86d097a80da60809057c9": {
+      "date": "2026-12-28",
+      "kg": 4.901,
+      "seconds": 31,
+      "order": 4
+    },
+    "694d7f9192dd347118eb1bdb8a996f7ecba26183dab41b701c69ada32136e581": {
+      "date": "2026-12-28",
+      "kg": 4.952,
+      "seconds": 72,
+      "order": 5
+    },
+    "f607dc697a712a33c6feb19574c8a4537eaf8d258d6ded484dc8f11cac653910": {
+      "date": "2026-12-28",
+      "kg": 3.911,
+      "seconds": 31,
+      "order": 6
+    },
+    "7863efa2ed554be2f9c33b35c55f907b03e0730cf3929999393a3fbdc54d4d53": {
+      "date": "2026-12-28",
+      "kg": 6.931,
+      "seconds": 163,
+      "order": 7
+    },
+    "703cd6f61f743ccdf676b3110a99b42094c040a78477ce448b3b5baededd8a80": {
+      "date": "2026-12-28",
+      "kg": 6.998,
+      "seconds": 156,
+      "order": 8
+    },
+    "842e99092d09a86fbfe3d00cc823f6364e6a545ffcc9545f4018a9fb79973929": {
+      "date": "2026-12-28",
+      "kg": 4.829,
+      "seconds": 29,
+      "order": 9
+    },
+    "49f04506289b2f22c2d1ed46c4752d7d55ec92a838e1be8996167bbd8e3d3fdc": {
+      "date": "2026-12-29",
+      "kg": 4.77,
+      "seconds": 30,
+      "order": 0
+    },
+    "df561d8ec2d8b4ef4f55071e11129a363b42c0c181879ed0cfe2c961e617c1ac": {
+      "date": "2026-12-29",
+      "kg": 4.956,
+      "seconds": 72,
+      "order": 1
+    },
+    "d43ec10576b324f3b1261503ca26221d2847148354095d9d4e6d1ed04b2679c0": {
+      "date": "2026-12-29",
+      "kg": 4.832,
+      "seconds": 30,
+      "order": 2
+    },
+    "aba5c0a78bf71e6d4ae97ec6069f9e46d247e012cf526f560adfa40b2e2b68ba": {
+      "date": "2026-12-29",
+      "kg": 6.957,
+      "seconds": 110,
+      "order": 3
+    },
+    "fa1a36d9e753efd57132d9f2651e62943a05df1c993265389b679e0460e5d0c8": {
+      "date": "2026-12-29",
+      "kg": 2.236,
+      "seconds": 18,
+      "order": 4
+    },
+    "480930011d4bba2ecf7144f29334f15899090fea0a520485d2904fbc55114607": {
+      "date": "2026-12-30",
+      "kg": 1.076,
+      "seconds": 219,
+      "order": 0
+    },
+    "46a82b6d755de238059a36575f8fd9371a9344d85f961834e164254d966634a7": {
+      "date": "2026-12-30",
+      "kg": 5.101,
+      "seconds": 35,
+      "order": 1
+    },
+    "8a0e437457117135defd22b700adf0acb28d3dec5667510bb03ce353b3eaf57d": {
+      "date": "2026-12-30",
+      "kg": 7.161,
+      "seconds": 183,
+      "order": 2
+    },
+    "ef02e75da9a69ea9cfcaf9888670cafb93516264663c35287175983a1cd82693": {
+      "date": "2026-12-30",
+      "kg": 6.823,
+      "seconds": 268,
+      "order": 3
+    },
+    "ad97c459bdd7e8ff4c18db777b3717676cdce2eeb5db978b70fd1971220267cd": {
+      "date": "2026-12-30",
+      "kg": 4.975,
+      "seconds": 30,
+      "order": 4
+    },
+    "987319132aaa713aba0dd8be57ef3ff4e51d7bf302460a1960bbf04ca2f3a994": {
+      "date": "2026-12-30",
+      "kg": 4.907,
+      "seconds": 53,
+      "order": 5
+    },
+    "224d844f61de25ebf7d739400373c92371c272dd30d9fb2a838fa5b316d2d431": {
+      "date": "2026-12-30",
+      "kg": 4.922,
+      "seconds": 26,
+      "order": 6
+    },
+    "86cd1e05a7fa2918b8aa04af221d37c2487b3f4bc7371f9ba51aa27b65b82518": {
+      "date": "2026-12-30",
+      "kg": 4.597,
+      "seconds": 30,
+      "order": 7
+    },
+    "ce8a32667d1ccd3176e9d82e64b17367557e0c527aa22d94182688c45e1c609f": {
+      "date": "2026-12-30",
+      "kg": 5.026,
+      "seconds": 46,
+      "order": 8
+    },
+    "a1272b80de375285e854fe40f63a024fbaf5ede598cee04a97c47439237e73f8": {
+      "date": "2026-12-30",
+      "kg": 6.989,
+      "seconds": 218,
+      "order": 9
+    },
+    "242312371b0e0414ec3400901ef61d7658f5c95d85b0b5f41a72f28f5e7fcaac": {
+      "date": "2026-12-31",
+      "kg": 3.094,
+      "seconds": 22,
+      "order": 0
+    },
+    "05eab63842c0e7fd9f6ece7febcb7a318247a315bb281c4f82a0819913b579ab": {
+      "date": "2026-12-31",
+      "kg": 6.978,
+      "seconds": 157,
+      "order": 1
+    },
+    "f5c3f3a5234063effa8877b2f60753cb338f6d1c5a8a17693cb5ccdf1f7fa33d": {
+      "date": "2026-12-31",
+      "kg": 4.818,
+      "seconds": 23,
+      "order": 2
+    },
+    "72d3b8dfb70670e4594f950bfb77c00a3c3aa75fa59ebe423cdfb9d907626be2": {
+      "date": "2026-12-31",
+      "kg": 5.045,
+      "seconds": 101,
+      "order": 3
+    },
+    "23b850e4d3bc4ec513675974031ebec9452e1d03a2a96fb40bc3f059125bd3d2": {
+      "date": "2026-12-31",
+      "kg": 6.735,
+      "seconds": 122,
+      "order": 4
+    },
+    "adb5cf449d260a88977d87afd2186dad4c981f50b28a44d8ded3e8893e649e6e": {
+      "date": "2026-12-31",
+      "kg": 5.014,
+      "seconds": 37,
+      "order": 5
+    },
+    "29542affa212d7541e4be2525800974de6ea2dc5fe1a4dbb10f05868c272bb7c": {
+      "date": "2027-01-01",
+      "kg": 4.707,
+      "seconds": 32,
+      "order": 0
+    },
+    "faf8e7300301bc8a31831246408b428296cb31737e1c96db8a7df96477c4a5c2": {
+      "date": "2027-01-01",
+      "kg": 4.834,
+      "seconds": 48,
+      "order": 1
+    },
+    "ead44364156d91e873f72bead853657ebe48716311cb5e28954207fe29171765": {
+      "date": "2027-01-01",
+      "kg": 3.114,
+      "seconds": 22,
+      "order": 2
+    },
+    "492bf698a840b301ccf33c954573d44a954125c5e9aaf61b1123617833b8aad6": {
+      "date": "2027-01-01",
+      "kg": 6.929,
+      "seconds": 215,
+      "order": 3
+    },
+    "6f5e99e1c421131c8fa21ae5de470cf9360a2a94939d15c622d622c4c44c1695": {
+      "date": "2027-01-01",
+      "kg": 5.061,
+      "seconds": 40,
+      "order": 4
+    },
+    "e74071239af59db70f0da9b1215b1ca13117ebb996167f6353816f4809919120": {
+      "date": "2027-01-01",
+      "kg": 6.895,
+      "seconds": 98,
+      "order": 5
+    },
+    "5fdec45441d3a0d97dbdb8fef0d7a9c4a49e2b5e5d05a48231852ea76a3ee0c7": {
+      "date": "2027-01-02",
+      "kg": 5.206,
+      "seconds": 32,
+      "order": 0
+    },
+    "cad1f2ee1c4215d3978e6d7ef764417c71f336e3b336590d529a7d6fe0713eea": {
+      "date": "2027-01-02",
+      "kg": 4.911,
+      "seconds": 77,
+      "order": 1
     }
   }
 }
